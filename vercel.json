@@ -5,7 +5,7 @@
   "installCommand": "",
   "framework": null,
   "rewrites": [
-    { "source": "/v1/:path*", "destination": "https://RENDER-SERVICE-NAME.onrender.com/v1/:path*" }
+    { "source": "/v1/:path*", "destination": "https://knowledge-monetization.onrender.com/v1/:path*" }
   ],
   "headers": [
     {
