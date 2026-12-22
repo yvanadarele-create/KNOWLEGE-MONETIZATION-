@@ -299,3 +299,23 @@ input:focus-visible, textarea:focus-visible { outline: 3px solid var(--indigo); 
 @media (prefers-reduced-motion: reduce) {
   * { scroll-behavior: auto !important; transition: none !important; animation: none !important; }
 }
+
+/* --- public pages: home, courses, a course ---------------------------------- */
+
+.public .hero h1 { max-width: 14ch; font-style: normal; font-weight: 500; margin-bottom: 1rem; }
+.hero-sub { font: italic 400 var(--step-2) / 1.25 var(--display); margin: 0 0 1.5rem; max-width: 30ch; }
+.how { padding-left: 1.1rem; }
+.how li { margin-bottom: 0.6rem; }
+.card { margin-top: 1.5rem; padding: 1.5rem; background: #fff; border: 1px solid var(--mist); border-radius: 6px; max-width: var(--measure); }
+.card h3 { margin-top: 0; font: 500 var(--step-2) / 1.15 var(--display); }
+.card h3 a { color: var(--ink); text-decoration: none; }
+.card h3 a:hover { color: var(--indigo); }
+.card > :last-child { margin-bottom: 0; }
+.crumbs ol { display: flex; flex-wrap: wrap; gap: 0.25rem 0.5rem; list-style: none; padding: 0; margin: 0 0 1.5rem; font-size: var(--step--1); color: #4a4f66; }
+.crumbs li + li::before { content: "/"; margin-right: 0.5rem; color: #8a8fa6; }
+.syllabus { list-style: none; padding: 0; margin: 0; max-width: var(--measure); }
+.syllabus li { padding: 1rem 0; border-top: 1px solid var(--mist); }
+.syllabus h3 { margin: 0.2rem 0 0.4rem; }
+.syllabus p { margin-bottom: 0.25rem; }
+.syllabus-n { font-size: var(--step--1); color: #4a4f66; }
+.tag { display: inline-block; margin-left: 0.4rem; padding: 0 0.45rem; border-radius: 99px; background: var(--wash); color: var(--indigo); font-weight: 600; }

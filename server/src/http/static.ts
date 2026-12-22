@@ -46,15 +46,24 @@ export function createStaticHandler(dir: string) {
       res.writeHead(400).end();
       return;
     }
+    const learning = path === "/learn" || path.startsWith("/learn/");
+    let status = 200;
     try {
       if ((await stat(file)).isDirectory()) file = join(file, "index.html");
     } catch {
-      // Every unknown path is the app: its router reads the #hash.
-      file = join(root, "index.html");
+      // Unknown paths in the learning area are the app (its router reads the
+      // #hash); anywhere else they are a real "not found".
+      if (learning) file = join(root, "learn", "index.html");
+      else {
+        file = join(root, "404.html");
+        status = 404;
+      }
     }
     try {
       const body = await readFile(file);
-      res.writeHead(200, {
+      res.writeHead(status, {
+        // The learning area is private: keep it out of search indexes.
+        ...(learning || status === 404 ? { "x-robots-tag": "noindex" } : {}),
         "content-type": TYPES[extname(file)] ?? "application/octet-stream",
         "cache-control": extname(file) === ".woff2" ? "public, max-age=31536000, immutable" : "no-cache",
         ...PAGE_HEADERS,

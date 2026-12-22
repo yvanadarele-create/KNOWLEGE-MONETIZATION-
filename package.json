@@ -9,7 +9,8 @@
     "dev": "node --experimental-strip-types --watch server/src/index.ts",
     "cli": "node --experimental-strip-types server/src/cli.ts",
     "typecheck": "tsc --noEmit",
-    "test": "node --experimental-strip-types --test --test-concurrency=1 server/test/unit.test.ts server/test/api.test.ts test/site.test.mjs"
+    "test": "node --experimental-strip-types --test --test-concurrency=1 server/test/unit.test.ts server/test/api.test.ts test/site.test.mjs test/pages.test.ts",
+    "build:pages": "node --experimental-strip-types scripts/build-pages.ts"
   },
   "dependencies": {
     "pg": "^8.16.0"

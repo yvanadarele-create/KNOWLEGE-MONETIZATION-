@@ -226,10 +226,23 @@ const STRINGS = {
 
 const KEY = "dtc-locale";
 
+// A link from a public page says which language it was in (?lang=fr). Take it
+// once, then drop it from the address so the language button keeps working.
+{
+  const url = new URL(location.href);
+  const asked = url.searchParams.get("lang");
+  if (asked === "fr" || asked === "en") {
+    localStorage.setItem(KEY, asked);
+    url.searchParams.delete("lang");
+    history.replaceState(null, "", url.pathname + url.search + url.hash);
+  }
+}
+
 export function getLocale() {
   const saved = localStorage.getItem(KEY);
   if (saved === "fr" || saved === "en") return saved;
-  return navigator.language?.toLowerCase().startsWith("en") ? "en" : "fr";
+  // English first; French for a browser set to French.
+  return navigator.language?.toLowerCase().startsWith("fr") ? "fr" : "en";
 }
 
 export function setLocale(l) {

@@ -31,7 +31,7 @@ function failure(err) {
 }
 
 function setTitle(part) {
-  document.title = part ? `${part} | ${t("seriesTitle")}` : t("seriesTitle");
+  document.title = part ? `${part} | Founder Academy` : `${t("seriesTitle")} | Founder Academy`;
 }
 
 /* ------------------------------------------------------------- chrome -- */
@@ -39,7 +39,6 @@ function setTitle(part) {
 function renderChrome() {
   document.documentElement.lang = getLocale();
   document.querySelector(".skip").textContent = t("skip");
-  document.querySelector(".brand").textContent = t("seriesTitle");
   document.querySelector(".foot").textContent = t("footer");
 
   const nav = document.getElementById("nav");

@@ -32,6 +32,20 @@ In the simple lesson:
 
 Every example made up for teaching says so ("Exemple imaginé", "Imagined example"). The places kept for Yvana's own stories stay in the simple lesson too, so a lesson cannot be published until they are written: the import refuses a simple lesson that leaves one out.
 
+## Search engines (SEO)
+
+The public pages are plain HTML, written by `npm run build:pages` from `seo.config.json` and the lesson files: the home page (`/`, `/fr/`), the course list (`/courses/`, `/fr/cours/`) and one page per course. Each has its own title, description, canonical address, English/French links, social-card tags and Schema.org data (Organization, Person, WebSite, BreadcrumbList). `sitemap.xml` and `robots.txt` are written with them. The tests fail if the pages in `site/` are out of date, so run `npm run build:pages` after changing the settings or a lesson.
+
+The learning area (accounts, lessons, exercises, progress) is the app at `/learn/`. It is marked `noindex` and blocked in `robots.txt`, so it stays out of search results.
+
+In `seo.config.json`:
+
+- `siteUrl`: the site's address. Change it when the course has its own domain, then rebuild the pages.
+- `verification.google` / `verification.bing`: the codes Google Search Console and Bing Webmaster Tools give you to prove you own the site. They go in the home page's head.
+- `courses[].published`: set to `true` once a course can really be taken. Only then does its page carry Schema.org `Course` data.
+
+Nothing here can promise a ranking or a date for indexing; that is up to the search engines.
+
 ## Run it on your computer
 
 You need Node.js 22.18 or newer and a PostgreSQL database. The free Neon plan works.

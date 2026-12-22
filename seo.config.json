@@ -1,0 +1,16 @@
+{
+  "siteUrl": "https://knowledge-monetization.vercel.app",
+  "brand": "Founder Academy",
+  "founder": "Affriee Darele Yvana",
+  "verification": {
+    "google": "",
+    "bing": ""
+  },
+  "courses": [
+    {
+      "series": "dtc",
+      "published": false,
+      "slug": { "en": "from-direction-to-creation", "fr": "de-la-direction-a-la-creation" }
+    }
+  ]
+}
