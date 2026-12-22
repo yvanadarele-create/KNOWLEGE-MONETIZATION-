@@ -19,13 +19,61 @@ export function inline(s) {
 }
 
 /**
- * The lesson script as HTML. The scripts use a small part of Markdown:
- * ### headings, paragraphs separated by blank lines, **bold**, *italic*,
- * "> " quoted lines and "- " lists. Anything else stays text.
+ * The lesson text as HTML. It uses a small part of Markdown: ### headings
+ * (each one starts a step), paragraphs separated by blank lines, **bold**,
+ * *italic*, "> " quoted lines and "- " lists. Anything else stays text.
+ *
+ * Four boxes, each opened by a line "::: kind Label" and closed by ":::":
+ *   example, remember, try   a framed box with the label on top
+ *   quiz                     a question; then one option per line,
+ *                            "- wrong | why" or "+ right | why"
  */
 export function renderScript(md) {
+  const lines = String(md).replace(/\r\n/g, "\n").split("\n");
   const out = [];
-  const blocks = String(md).replace(/\r\n/g, "\n").split(/\n{2,}/);
+  let plain = [];
+  for (let i = 0; i < lines.length; i++) {
+    const open = /^:::\s*(example|remember|try|quiz)\b\s*(.*)$/.exec(lines[i].trim());
+    if (!open) { plain.push(lines[i]); continue; }
+    const inner = [];
+    let j = i + 1;
+    while (j < lines.length && lines[j].trim() !== ":::") inner.push(lines[j++]);
+    out.push(renderPlain(plain.join("\n")));
+    plain = [];
+    out.push(open[1] === "quiz" ? renderQuiz(open[2], inner) : renderBox(open[1], open[2], inner.join("\n")));
+    i = j;
+  }
+  out.push(renderPlain(plain.join("\n")));
+  return out.filter(Boolean).join("\n");
+}
+
+function renderBox(kind, label, body) {
+  const head = label ? `<p class="box-label">${inline(label)}</p>` : "";
+  return `<aside class="box box-${kind}">${head}${renderPlain(body)}</aside>`;
+}
+
+function renderQuiz(label, lines) {
+  const question = [];
+  const options = [];
+  for (const raw of lines) {
+    const line = raw.trim();
+    const m = /^([+-])\s+(.*)$/.exec(line);
+    if (!m) { if (line) question.push(line); continue; }
+    const cut = m[2].indexOf(" | ");
+    const text = cut < 0 ? m[2] : m[2].slice(0, cut);
+    const why = cut < 0 ? "" : m[2].slice(cut + 3);
+    options.push(
+      `<li><button type="button" class="quiz-option" data-correct="${m[1] === "+" ? "1" : "0"}" data-why="${escapeHtml(why)}">${inline(text)}</button></li>`,
+    );
+  }
+  const head = label ? `<p class="box-label">${inline(label)}</p>` : "";
+  return `<div class="box quiz">${head}<p class="quiz-q">${inline(question.join(" "))}</p>`
+    + `<ul class="quiz-options">${options.join("")}</ul><p class="quiz-why" aria-live="polite"></p></div>`;
+}
+
+function renderPlain(md) {
+  const out = [];
+  const blocks = String(md).split(/\n{2,}/);
   for (const raw of blocks) {
     // "---" separators are a writing aid in the scripts, not content.
     const lines = raw.split("\n").filter((l) => l.trim() !== "" && !/^-{3,}\s*$/.test(l.trim()));

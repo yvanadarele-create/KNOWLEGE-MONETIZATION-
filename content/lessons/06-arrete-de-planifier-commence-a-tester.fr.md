@@ -25,6 +25,102 @@ founder_inputs_required: 2
 
 ---
 
+## Leçon simple
+
+### Le piège du plan parfait
+On peut passer des mois à préparer : le nom, le logo, le site, un business plan de quarante pages. Et découvrir le jour du lancement que personne n'en veut.
+
+Il existe une autre façon de faire : **tester tôt, en petit.** C'est moins confortable. Mais tu apprends beaucoup plus vite.
+
+::: remember Ce que tu vas faire
+- Comprendre ce qu'est un petit test.
+- Écrire ton critère de réussite **avant** de tester.
+- Décider : continuer, ajuster ou arrêter.
+:::
+
+### Pourquoi on préfère planifier
+Planifier, c'est confortable : sur papier, ton idée ne peut pas échouer. Personne ne te dit non.
+
+Tester, c'est inconfortable : tu peux entendre « non merci ».
+
+Mais un « non » au bout de deux semaines est une information précieuse. Un « non » au bout d'un an et de toutes tes économies fait beaucoup plus mal.
+
+::: remember À retenir
+Le test ne crée pas l'échec. Il te le montre plus tôt, quand il coûte encore peu.
+:::
+
+> **[À COMPLÉTER PAR YVANA : 3 à 5 phrases sur un moment où tu as trop préparé avant de montrer quelque chose, ou où un test rapide t'a appris quelque chose. Uniquement du vécu. Sinon, supprime ce passage.]**
+
+### Qu'est-ce qu'un petit test ?
+Un test, c'est **la plus petite action** qui vérifie ton hypothèse la plus risquée, avec de vraies personnes. Pas besoin de tout construire.
+
+::: example Trois hypothèses, trois tests (exemples)
+**« Les gens ont vraiment ce problème. »** Parle à dix personnes concernées. Demande-leur la dernière fois qu'elles l'ont vécu.
+**« Les gens paieraient pour ça. »** Prépare dix repas toi-même et annonce-les dans un groupe d'étudiants, à un vrai prix. Compte combien sont commandés et payés.
+**« Je peux le livrer. »** Fais-le dix fois en petit. Note le temps, les coûts, ce qui coince.
+:::
+
+Une règle : **ton test doit être honnête.** Tu peux faire à la main au lieu d'avoir une appli. Tu peux dire « c'est une première version ». Mais tu ne dis jamais qu'un produit existe s'il n'existe pas. Et tu ne fais jamais payer pour quelque chose que tu ne livreras pas.
+
+::: quiz Petite question
+Lequel de ces tests est honnête ?
+- Faire payer une appli que tu n'as pas encore construite, sans le dire. | Tu fais payer pour quelque chose qui n'existe pas. C'est malhonnête.
++ Livrer dix repas toi-même, en disant que c'est une première version. | C'est petit, réel et honnête. Et tu apprends vraiment quelque chose.
+:::
+
+### Décider avant de tester
+Avant de commencer, écris trois choses. Presque tout le monde saute cette étape.
+
+- **L'hypothèse testée.** « Les étudiants de ce campus paieraient 1 000 F pour un repas livré à midi. »
+- **Le test.** « Je propose dix repas par jour pendant cinq jours, dans deux groupes WhatsApp de la faculté. »
+- **Le critère de réussite, avec un chiffre.** « Si au moins trente repas sont commandés et payés dans la semaine, je continue. »
+
+Pourquoi avant ? Parce qu'après, on se raconte des histoires. Huit commandes, et on se dit : « C'est un bon début. » Si tu avais écrit trente, tu sais que ce n'est pas encore ça.
+
+::: quiz Petite question
+Quel critère de réussite est le meilleur ?
+- « Voir si les gens aiment. » | Pas de chiffre : à la fin, tu ne sauras pas si c'est réussi.
++ « Au moins 30 repas payés en 5 jours. » | Un chiffre et une durée, écrits à l'avance. Tu pourras comparer honnêtement.
+:::
+
+### Écouter les retours
+Pendant le test, ton travail, c'est d'écouter. Pose des questions ouvertes :
+
+- « Qu'est-ce qui t'a fait commander ? »
+- « Qu'est-ce qui t'a presque fait renoncer ? »
+- « Qu'est-ce que tu changerais ? »
+
+Les compliments font plaisir, mais ils apprennent peu. Les critiques et les hésitations sont de l'or : note-les avec les mots des gens.
+
+Et regarde ce que les gens **font** : est-ce qu'ils commandent une deuxième fois ? Un deuxième achat en dit plus que dix « c'est trop bien ».
+
+### Continuer, ajuster ou arrêter
+À la fin, compare le résultat à ton critère écrit. Trois décisions possibles :
+
+- **Continuer :** le critère est atteint. Tu testes la prochaine hypothèse la plus risquée.
+- **Ajuster :** le critère n'est pas atteint, mais les retours montrent une piste (le prix, le moment, le client). Tu changes **une seule** chose et tu testes encore.
+- **Arrêter :** le problème n'est pas assez important, ou les gens ne paieront pas. Ce n'est pas un échec : tu l'as appris en deux semaines au lieu de deux ans. Retourne à ton journal ou à ta liste « plus tard ».
+
+::: quiz Petite question
+Critère : 30 repas payés. Résultat : 12. Les clients disent presque tous : « Trop cher, mais très bon. » Que fais-tu ?
+- Continuer comme avant. | Le critère n'est pas atteint. Continuer sans rien changer, c'est ignorer le test.
++ Ajuster le prix, puis tester encore. | Les retours montrent une piste claire. Tu changes une seule chose : le prix.
+- Tout arrêter tout de suite. | Les gens aiment le repas. Il reste une piste à tester avant d'arrêter.
+:::
+
+### À toi maintenant
+::: try Ton exercice
+Dans l'exercice en dessous, écris ton plan de test sur 14 jours : l'hypothèse, le test, le critère chiffré, ce que tu dépenses au maximum. Puis fais le test. Reviens noter le résultat, les retours avec les mots des gens, et ta décision.
+:::
+
+C'était la dernière leçon. Six étapes : décider qui tu veux devenir, voir ce que tu as déjà, voir les problèmes, passer de l'idée à une vraie solution, choisir ce qui compte, et tester.
+
+Aucune de ces étapes ne garantit le succès. Mais ensemble, elles te donnent une façon de réfléchir que tu peux réutiliser pour chaque projet.
+
+> **[À COMPLÉTER PAR YVANA, facultatif : un mot personnel de fin, par exemple ce que tu testes toi-même en ce moment. Seulement si c'est vrai.]**
+
+Maintenant, va tester.
+
 ## 1. Miniature
 - **Concept :** Yvana referme un gros classeur « PLAN » et tient à la place une petite fiche avec trois lignes.
 - **Texte :** **TESTE. PETIT. VITE.**

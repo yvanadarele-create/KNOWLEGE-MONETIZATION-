@@ -157,6 +157,75 @@ function resultView(assignment) {
   };
 }
 
+/**
+ * The lesson one step at a time: each ### heading starts a step. The learner
+ * can also show every step on one page. Text with no heading stays as it is.
+ */
+function steps(prose) {
+  const parts = [];
+  for (const node of [...prose.childNodes]) {
+    if (node.nodeName === "H3" || parts.length === 0) parts.push(el("section", { class: "step" }));
+    parts[parts.length - 1].append(node);
+  }
+  if (parts.length < 2) return prose;
+  prose.replaceChildren(...parts);
+
+  let at = 0;
+  let all = false;
+  const count = el("p", { class: "step-count", "aria-live": "polite" });
+  const bar = el("progress", { class: "step-bar", max: String(parts.length), value: "1" });
+  const prev = el("button", { type: "button", class: "quiet", onclick: () => go(at - 1) }, t("stepPrev"));
+  const next = el("button", { type: "button", class: "primary", onclick: () => (at < parts.length - 1 ? go(at + 1) : toExercise()) });
+  const toggle = el("button", { type: "button", class: "quiet step-toggle", onclick: () => { all = !all; show(); } });
+  const head = el("div", { class: "step-head" }, count, bar);
+  const nav = el("div", { class: "step-nav" }, prev, next);
+
+  function toExercise() {
+    const h = document.getElementById("exercise-title");
+    if (!h) return;
+    h.setAttribute("tabindex", "-1");
+    h.scrollIntoView({ block: "start" });
+    h.focus({ preventScroll: true });
+  }
+  function show() {
+    parts.forEach((p, i) => { p.hidden = !all && i !== at; });
+    head.hidden = all;
+    nav.hidden = all;
+    toggle.textContent = all ? t("stepShowSteps") : t("stepShowAll");
+    count.textContent = t("stepOf", at + 1, parts.length);
+    bar.value = at + 1;
+    prev.disabled = at === 0;
+    next.textContent = at < parts.length - 1 ? t("stepNext") : t("stepToExercise");
+  }
+  function go(i) {
+    at = Math.max(0, Math.min(parts.length - 1, i));
+    show();
+    const h = parts[at].querySelector("h3");
+    if (h) {
+      h.setAttribute("tabindex", "-1");
+      head.scrollIntoView({ block: "nearest" });
+      h.focus({ preventScroll: true });
+    }
+  }
+  show();
+  return el("div", { class: "stepper" }, head, prose, nav, toggle);
+}
+
+/** A quick question: the explanation appears once the learner picks an answer. */
+main.addEventListener("click", (event) => {
+  const option = event.target.closest?.(".quiz-option");
+  if (!option) return;
+  const quiz = option.closest(".quiz");
+  for (const o of quiz.querySelectorAll(".quiz-option")) {
+    o.classList.remove("picked", "right", "wrong");
+    o.removeAttribute("aria-pressed");
+  }
+  const right = option.dataset.correct === "1";
+  option.classList.add("picked", right ? "right" : "wrong");
+  option.setAttribute("aria-pressed", "true");
+  quiz.querySelector(".quiz-why").textContent = `${right ? t("quizRight") : t("quizWrong")} ${option.dataset.why ?? ""}`.trim();
+});
+
 async function lesson(id) {
   const locale = getLocale();
   let data, catalogue;
@@ -198,7 +267,7 @@ async function lesson(id) {
     el("h2", { id: "script-title" }, t("scriptTitle")));
   const body = el("div", { class: "prose" });
   body.innerHTML = renderScript(data.body); // escaped inside renderScript
-  script.append(body);
+  script.append(steps(body));
 
   const signedIn = Boolean(learner());
   const latest = data.latestSubmission;

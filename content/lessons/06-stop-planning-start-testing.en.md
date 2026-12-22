@@ -20,6 +20,102 @@ founder_inputs_required: 2
 
 **Learning objective:** the learner can turn their riskiest assumption into a small test without building everything, define success in advance, gather honest feedback, and decide whether to continue, adjust or stop.
 
+## Simple lesson
+
+### The perfect-plan trap
+You can spend months preparing: the name, the logo, the website, a forty-page business plan. And find out on launch day that nobody wants it.
+
+There is another way: **test early, and small.** It's less comfortable. But you learn much faster.
+
+::: remember What you'll do
+- Understand what a small test is.
+- Write your success criterion **before** testing.
+- Decide: continue, adjust or stop.
+:::
+
+### Why we prefer planning
+Planning is comfortable: on paper, your idea can't fail. Nobody says no.
+
+Testing is uncomfortable: you might hear "no thanks".
+
+But a "no" after two weeks is valuable information. A "no" after a year and all your savings hurts much more.
+
+::: remember Remember
+A test doesn't create failure. It shows it to you earlier, while it is still cheap.
+:::
+
+> **[TO BE COMPLETED BY YVANA: 3 to 5 sentences about a time you prepared too much before showing something to real people, or a time a quick test taught you something. Only what you lived. Otherwise, delete this passage.]**
+
+### What is a small test?
+A test is **the smallest action** that checks your riskiest assumption, with real people. You don't need to build everything.
+
+::: example Three assumptions, three tests (examples)
+**"People really have this problem."** Talk to ten people who have it. Ask them about the last time it happened.
+**"People would pay for this."** Make ten meals yourself and announce them in a student group, at a real price. Count how many are ordered and paid for.
+**"I can deliver it."** Do it ten times, small. Note the time, the costs, what gets stuck.
+:::
+
+One rule: **your test must be honest.** You can do things by hand instead of having an app. You can say "this is a first version". But you never claim a product exists when it doesn't. And you never charge for something you won't deliver.
+
+::: quiz Quick question
+Which of these tests is honest?
+- Charging for an app you haven't built yet, without saying so. | You'd be charging for something that doesn't exist. That's dishonest.
++ Delivering ten meals yourself, saying it's a first version. | It's small, real and honest. And you really learn something.
+:::
+
+### Decide before you test
+Before you start, write down three things. Almost everyone skips this step.
+
+- **The assumption you are testing.** "Students on this campus would pay 1,000 F for a meal delivered at noon."
+- **The test.** "I offer ten meals a day for five days, in two WhatsApp groups of the faculty."
+- **The success criterion, with a number.** "If at least thirty meals are ordered and paid for in the week, I continue."
+
+Why before? Because afterwards, we tell ourselves stories. Eight orders, and we think: "That's a good start." If you had written thirty, you know it's not there yet.
+
+::: quiz Quick question
+Which success criterion is best?
+- "See if people like it." | No number: at the end, you won't know if it worked.
++ "At least 30 meals paid for in 5 days." | A number and a time limit, written in advance. You can compare honestly.
+:::
+
+### Listen to feedback
+During the test, your job is to listen. Ask open questions:
+
+- "What made you order?"
+- "What almost made you give up?"
+- "What would you change?"
+
+Compliments feel nice, but teach little. Criticism and hesitation are gold: write them down in people's own words.
+
+And watch what people **do**: do they order a second time? A second purchase says more than ten "that's great".
+
+### Continue, adjust or stop
+At the end, compare the result with your written criterion. Three possible decisions:
+
+- **Continue:** the criterion is met. You test the next riskiest assumption.
+- **Adjust:** the criterion isn't met, but the feedback shows a lead (the price, the timing, the customer). You change **only one** thing and test again.
+- **Stop:** the problem isn't important enough, or people won't pay. That's not failure: you learned it in two weeks instead of two years. Go back to your journal or your "later" list.
+
+::: quiz Quick question
+Criterion: 30 meals paid for. Result: 12. Almost every customer says: "Too expensive, but very good." What do you do?
+- Carry on as before. | The criterion isn't met. Carrying on unchanged means ignoring the test.
++ Adjust the price, then test again. | The feedback shows a clear lead. You change one thing: the price.
+- Stop everything right away. | People like the meal. There's a lead to test before stopping.
+:::
+
+### Your turn
+::: try Your exercise
+In the exercise below, write your 14-day test plan: the assumption, the test, the numeric criterion, the most you will spend. Then run the test. Come back to record the result, the feedback in people's own words, and your decision.
+:::
+
+That was the last lesson. Six steps: decide who you want to become, see what you already have, see problems, go from an idea to a real solution, choose what matters, and test.
+
+None of these steps guarantees success. But together, they give you a way of thinking you can reuse for every project.
+
+> **[TO BE COMPLETED BY YVANA, optional: a personal closing word, for example what you are testing yourself right now. Only if it is true.]**
+
+Now go and test.
+
 ## Thumbnail text
 **TEST. SMALL. FAST.**
 

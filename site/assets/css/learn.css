@@ -207,6 +207,42 @@ p { margin: 0 0 1rem; }
 .prose p { line-height: 1.7; }
 .prose blockquote { margin: 1.5rem 0; padding-left: 1rem; border-left: 3px solid var(--mist); color: #2b3050; }
 
+/* The lesson, one step at a time. */
+.stepper [hidden] { display: none !important; }
+.stepper { max-width: var(--measure); }
+.step-head { position: sticky; top: 0; z-index: 1; background: var(--paper); padding: 0.75rem 0; }
+.step-count { font-size: var(--step--1); color: #4a4f66; margin: 0 0 0.4rem; }
+.step-bar { display: block; width: 100%; height: 0.4rem; appearance: none; border: 0; border-radius: 99px; background: var(--mist); overflow: hidden; }
+.step-bar::-webkit-progress-bar { background: var(--mist); }
+.step-bar::-webkit-progress-value { background: var(--kola); }
+.step-bar::-moz-progress-bar { background: var(--kola); }
+.step h3 { margin-top: 1rem; }
+.step h3:focus { outline: none; }
+.step-nav { display: flex; justify-content: space-between; align-items: center; gap: 1rem; margin-top: 2rem; }
+.step-nav .quiet:disabled { visibility: hidden; }
+.step-toggle { display: block; margin-top: 1.25rem; font-size: var(--step--1); }
+
+/* Boxes inside a lesson: an example, what to remember, something to try. */
+.box { margin: 1.5rem 0; padding: 1rem 1.15rem; background: #fff; border: 1px solid var(--mist); border-radius: 6px; }
+.box > :last-child { margin-bottom: 0; }
+.box-label { font-weight: 600; margin: 0 0 0.4rem; }
+.box-example { border-left: 4px solid var(--indigo); }
+.box-remember { background: var(--wash); border-color: var(--wash); }
+.box-try { border-style: dashed; border-color: var(--indigo); }
+
+/* A quick question. */
+.quiz-q { font-weight: 500; }
+.quiz-options { list-style: none; padding: 0; margin: 0.75rem 0 0; display: grid; gap: 0.5rem; }
+.quiz-option {
+  width: 100%; text-align: left; font: inherit; color: var(--ink); cursor: pointer;
+  background: var(--paper); border: 1px solid #b9bfd3; border-radius: 6px; padding: 0.7rem 0.85rem;
+}
+.quiz-option:hover { border-color: var(--indigo); }
+.quiz-option:focus-visible { outline: 3px solid var(--indigo); outline-offset: 1px; }
+.quiz-option.right { border-color: #2f6b3a; background: #e8f3ea; }
+.quiz-option.wrong { border-color: var(--error); background: #f8e9eb; }
+.quiz-why { margin: 0.75rem 0 0; min-height: 1.5em; }
+
 .locked { margin-top: 1rem; }
 .locked h2 { margin-top: 0; }
 

@@ -60,3 +60,26 @@ test("the objective loses its opening and renders its italics safely", () => {
 test("--- separators are not shown", () => {
   assert.ok(!renderScript("Fin.\n\n---\n").includes("---"));
 });
+
+test("boxes and quick questions render, escaped, with the answer kept for after the click", () => {
+  const md = [
+    "### Étape",
+    "::: example Exemple <b>",
+    "Awa vend du **jus**.",
+    ":::",
+    "::: quiz Petite question",
+    "Laquelle ?",
+    "- Je veux réussir. | C'est un souhait <i>.",
+    "+ Un métier stable. | C'est précis.",
+    ":::",
+    "Fin.",
+  ].join("\n");
+  const html = renderScript(md);
+  assert.ok(html.includes('<aside class="box box-example"><p class="box-label">Exemple &lt;b&gt;</p>'));
+  assert.ok(html.includes("<strong>jus</strong>"));
+  assert.ok(html.includes('data-correct="1" data-why="C&#39;est précis."'));
+  assert.ok(html.includes('data-why="C&#39;est un souhait &lt;i&gt;."'));
+  assert.ok(html.includes('<p class="quiz-q">Laquelle ?</p>'));
+  assert.ok(html.trim().endsWith("<p>Fin.</p>"));
+  assert.ok(!html.includes(":::"));
+});

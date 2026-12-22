@@ -23,6 +23,91 @@ founder_inputs_required: 1
 
 ---
 
+## Leçon simple
+
+### Commence par un problème
+Beaucoup de gens qui veulent entreprendre cherchent une idée géniale, que personne n'a jamais eue. Et souvent, ils ne trouvent rien.
+
+Un projet utile ne commence pas par une idée. **Il commence par un problème.**
+
+Une idée, c'est une réponse. Un problème, c'est une question. Si tu commences par la réponse, tu passes ton temps à chercher quelqu'un qui a la bonne question.
+
+::: remember Ce que tu vas faire
+- Reconnaître un vrai problème.
+- Observer ce que les gens font, pas ce qu'ils disent.
+- Trouver la cause, pas seulement le symptôme.
+:::
+
+### Les 4 signes d'un vrai problème
+Tout ce qui est désagréable n'est pas un problème qui vaut la peine. Cherche ces quatre signes :
+
+- **Il revient souvent.** Un bouchon une fois par an, c'est une gêne. Deux heures de transport chaque jour, c'est un problème.
+- **Il coûte quelque chose.** De l'argent, du temps, de la santé, du stress.
+- **Les gens essaient déjà de le régler.** Ils bricolent, ils paient quelqu'un, ils perdent du temps.
+- **Quelqu'un s'en soucie assez** pour y mettre du temps ou de l'argent.
+
+::: quiz Petite question
+Lequel ressemble le plus à un vrai problème ?
+- Il pleut le jour de ton anniversaire. | Ça arrive rarement, et personne ne paie pour régler ça.
++ Chaque matin, des parents attendent 40 minutes un taxi pour amener les enfants à l'école. | Ça revient chaque jour, ça coûte du temps, et les parents cherchent déjà des solutions.
+- Tu n'aimes pas la couleur d'un bus. | C'est une gêne, mais ça ne coûte presque rien.
+:::
+
+### Regarde ce que les gens font
+Le piège, c'est de demander aux gens : « Est-ce que tu utiliserais mon idée ? » Presque tout le monde dit oui. Par gentillesse. Dire oui ne coûte rien.
+
+**Ce qui compte, c'est ce que les gens font.**
+
+Cherche les bricolages : un cahier, un groupe WhatsApp, un tableau au mur, un cousin qu'on appelle à chaque fois. Un bricolage montre un vrai problème, et la solution que les gens utilisent faute de mieux.
+
+::: example Exemple imaginé
+Au marché, une vendeuse de pagnes note les crédits de ses clientes dans un cahier. Chaque soir, elle passe 30 minutes à refaire les comptes. Le cahier est un bricolage. Le problème : suivre les crédits prend du temps et crée des erreurs.
+:::
+
+Observe au marché, dans ta famille, à l'université, dans les transports. Note ce qui énerve, ce qui ralentit, ce qui se répète.
+
+> **[À COMPLÉTER PAR YVANA : 3 à 5 phrases sur un problème réel que tu as observé en regardant des gens faire (par exemple, si c'est vrai : les difficultés d'emballage des petits commerces). Uniquement du vécu. Sinon, supprime ce passage.]**
+
+### Symptôme ou cause ?
+Quand une fissure apparaît dans un mur, on ne se contente pas de la reboucher. La fissure est un **symptôme**. La **cause** est peut-être ailleurs : le sol qui bouge, l'eau qui s'infiltre. Si on bouche sans comprendre, la fissure revient.
+
+Les problèmes de tous les jours, c'est pareil.
+
+::: example Exemple imaginé : le restaurant qui perd des clients
+Le symptôme : il y a moins de monde.
+Les causes possibles : les prix, l'attente trop longue, un nouveau concurrent, un plat qui a changé.
+Chaque cause demande une solution différente.
+:::
+
+Un outil simple : **demande « pourquoi ? » plusieurs fois de suite.**
+
+- Pourquoi les clients partent ? Parce qu'ils attendent trop.
+- Pourquoi ils attendent ? Parce que tout est préparé à la commande.
+- Pourquoi ? Continue jusqu'à trouver quelque chose sur quoi tu peux agir.
+
+### Enquête avant de proposer
+Quand tu as trouvé un problème, ne saute pas tout de suite à la solution. Réponds d'abord à quatre questions :
+
+- **Qui** a ce problème, exactement ? Pas « tout le monde ».
+- **À quelle fréquence ?** Chaque jour, chaque mois, une fois dans la vie ?
+- **Que font les gens aujourd'hui** pour s'en sortir ? Combien ça leur coûte ?
+- **Qu'est-ce qui ne va pas** dans ces solutions ?
+
+Pour répondre, parle aux gens. Ne présente pas ton idée. Demande : « Raconte-moi la dernière fois que ça t'est arrivé. » Une histoire précise vaut plus que dix avis.
+
+::: quiz Petite question
+Quelle question t'apprend le plus ?
+- « Est-ce que tu achèterais une appli pour ça ? » | Les gens disent souvent oui pour être gentils. Ça ne prouve rien.
++ « Raconte-moi la dernière fois que ça t'est arrivé. » | Tu entends ce qui s'est vraiment passé, pas une promesse.
+:::
+
+### À toi maintenant
+::: try Ton exercice
+Dans l'exercice en dessous, note cinq problèmes réels autour de toi. Pour chacun : qui le vit, à quelle fréquence, ce que les gens font aujourd'hui et ce que ça coûte, comment tu l'as observé, et au moins un « pourquoi ». Parle à au moins deux personnes concernées. Pas de solution pour l'instant.
+:::
+
+Dans la leçon 4, tu choisis un de ces problèmes. Et tu vas voir qu'une idée, ce n'est pas encore un business.
+
 ## 1. Miniature
 - **Concept :** Yvana tient une loupe devant une scène de rue floue ; une seule zone nette.
 - **Texte :** **PAS D'IDÉE. UN PROBLÈME.**

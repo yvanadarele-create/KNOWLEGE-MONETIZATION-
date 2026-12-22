@@ -74,10 +74,18 @@ export function parseLessonFile(file: string, text: string): ParsedLesson {
   const centralQuestion = field(locale === "fr" ? ["Question centrale"] : ["Central question"]);
   const objective = field(locale === "fr" ? ["Objectif d'apprentissage"] : ["Learning objective"]);
 
-  const script = locale === "fr"
+  // What the learner reads: the simple, step-by-step lesson when the file has
+  // one, otherwise the video script itself.
+  const simple = section(body, locale === "fr" ? /^## Leçon simple\s*$/mu : /^## Simple lesson\s*$/mu, /^## /mu);
+  const script = simple ?? (locale === "fr"
     ? section(body, /^## 3\. Script complet\b.*$/mu, /^## 4\./mu)
-    : section(body, /^## Full script\b.*$/mu, /^## On-screen text/mu);
+    : section(body, /^## Full script\b.*$/mu, /^## On-screen text/mu));
   if (!script) throw new ContentError(`${file}: no script section`);
+  // The founder's stories still to write must stay visible to the publish
+  // check, which reads only the learner's text.
+  if (simple && FOUNDER_MARKER.test(script) === false && FOUNDER_MARKER.test(body)) {
+    throw new ContentError(`${file}: the simple lesson leaves out a founder story still to write`);
+  }
 
   return {
     id: need("id"),

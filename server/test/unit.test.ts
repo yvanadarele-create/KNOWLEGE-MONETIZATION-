@@ -8,7 +8,7 @@ import {
   InvalidAnswers,
   normaliseAnswers,
 } from "../src/learn/assignments.ts";
-import { FOUNDER_MARKER, learnerScript, readLessonDir } from "../src/learn/content.ts";
+import { ContentError, FOUNDER_MARKER, learnerScript, parseLessonFile, readLessonDir } from "../src/learn/content.ts";
 
 /** The content import and the completion checks, without a database. */
 
@@ -142,3 +142,27 @@ describe("assignment checks", () => {
   });
 });
 
+
+describe("simple lessons", () => {
+  test("every lesson shows its simple, step-by-step version, with the founder's stories still to write", async () => {
+    const lessons = await readLessonDir(fileURLToPath(new URL("../../content/lessons", import.meta.url)));
+    assert.equal(lessons.length, 12);
+    for (const l of lessons) {
+      assert.match(l.bodyMd, /^### /u, `${l.file} starts with a step`);
+      assert.match(l.bodyMd, /^::: quiz /mu, `${l.file} has a quick question`);
+      assert.match(l.bodyMd, /^::: try /mu, `${l.file} points to the exercise`);
+      assert.ok(!/Scène \d|Scene \d/u.test(l.bodyMd), `${l.file} is not the video script`);
+      assert.ok(FOUNDER_MARKER.test(l.bodyMd), `${l.file} keeps the founder placeholders`);
+    }
+  });
+
+  test("a simple lesson that drops a founder story still to write is refused", () => {
+    const file = [
+      "---", "id: x", "series: s", "stage: 1", "position: 1", "locale: fr", "access: free", "---",
+      "# Vidéo 1 — Titre", "**Question centrale :** Q ?", "**Objectif d'apprentissage :** O.",
+      "## Leçon simple", "### Étape", "Texte.",
+      "## 3. Script complet", "> **[À COMPLÉTER PAR YVANA : histoire]**", "## 4. Fin",
+    ].join("\n");
+    assert.throws(() => parseLessonFile("x.fr.md", file), ContentError);
+  });
+});

@@ -20,6 +20,109 @@ founder_inputs_required: 1
 
 **Learning objective:** by the end, the learner can tell knowledge, skills, experience and interests apart, knows the difference between knowing and doing, and can identify their real gaps against their vision.
 
+## Simple lesson
+
+### Your starting point may already be here
+When people want to change their lives, they often think: "I need to learn something new."
+
+Learning is good. But you may already have a lot. You just never looked at it.
+
+In lesson 1, you wrote where you want to arrive. Here, you look at where you start from.
+
+::: remember What you'll do
+- Separate 4 things: knowledge, skills, experience, interests.
+- Find your hidden skills.
+- List what you are really missing.
+:::
+
+### Four different things
+When we say "what I know", we often mix up four things:
+
+- **Your knowledge**: what you understand. For example: how a budget works, the rules of football, how cassava is grown.
+- **Your skills**: what you can *do*. For example: edit a video, sell, repair a phone, explain a lesson.
+- **Your experience**: what you lived through and learned from. For example: a small job, helping in the family business, running a club.
+- **Your interests**: the topics you keep coming back to on your own. What you watch and read without anyone asking you to.
+
+Many people say: "I have nothing." That is rarely true. Nobody ever asked them to make the list.
+
+::: quiz Quick question
+"I can replace a phone screen." That is…
+- knowledge. | Knowledge is what you understand. Here, you can *do* it.
++ a skill. | You can do it with your hands: it's a skill.
+- an interest. | An interest is a topic you are drawn to. Here, it's something you can do.
+:::
+
+### Hidden skills
+A skill learned in one place can be useful somewhere else. We call it a **transferable** skill.
+
+::: example Imagined example
+Mariam has helped her mother run a shop for five years. She says: "I know nothing about business."
+Yet she can manage stock. She can handle difficult customers. She knows what sells in each season. She gives change quickly and correctly.
+Those are skills. She just never called them that.
+:::
+
+::: example Another imagined example
+Yao always explains the exercises to classmates before exams. That is called teaching. It can become a course, videos, a job.
+:::
+
+> **[TO BE COMPLETED BY YVANA: 3 to 5 sentences about a skill you learned in one field that helped you in another (for example, if it is true: what civil engineering brings to your technology projects). Only what you lived. Otherwise, delete this passage.]**
+
+### Knowing, or knowing how?
+There is a difference between *knowing* something and being able to *do* it.
+
+::: example Imagined example
+Ibrahim has watched ten videos about photography. He knows the words: aperture, shutter speed, light. A customer asks him for a good photo of their shoes, in a dark shop. Can he do it? He doesn't know yet: he has never tried.
+:::
+
+The test is simple: **do you have proof?** Something you did that someone can see. A project, a result, a customer, even a small one.
+
+- With proof, it is a **skill**.
+- Without proof, it is **knowledge**. That's a good start, but not yet something to build on.
+
+::: remember Remember
+Watching tutorials makes you feel you know. Proof is what you have already done.
+:::
+
+::: quiz Quick question
+Awa did the hair of five customers last month, and they paid her. Does her skill have proof?
++ Yes. | Five customers served and paid: that's proof someone can check.
+- No, she needs a diploma. | A diploma is one kind of proof, not the only one. Work done for real customers counts too.
+:::
+
+### What you are really missing
+Now look at what is missing. Not everything that is missing: only what is missing **for your vision** from lesson 1.
+
+Ask yourself three questions:
+
+- Which skills are essential to become the person I described?
+- Which ones do I already have, even a little?
+- Which ones do I not have at all?
+
+What you can't do yet is nothing to be ashamed of. It is a to-do list. A short, precise list helps more than a vague "I'm not ready".
+
+### Learn by doing
+For each gap, find **the smallest possible action this week**.
+
+::: example Example
+Not: "become a web developer".
+Instead: "make a simple web page and show it to one person".
+:::
+
+Do it, then ask for feedback. That is how knowledge becomes a skill.
+
+::: quiz Quick question
+Which action is most useful this week?
+- "Get good at marketing." | That's a goal, not an action. You won't know when it's done.
++ "Write three messages to sell my juice, and ask two friends which is clearest." | It's small and concrete, and you get feedback right away.
+:::
+
+### Your turn
+::: try Your exercise
+Make your inventory in the exercise below: your knowledge, your skills with proof, your experiences, your interests. Then your most important gaps for your vision, with one small action for each.
+:::
+
+In lesson 3, we look up: we learn to see the problems around us.
+
 ## Thumbnail text
 **YOU KNOW MORE THAN YOU THINK** (short version: **YOU ALREADY KNOW MORE**)
 

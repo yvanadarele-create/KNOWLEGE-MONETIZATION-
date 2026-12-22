@@ -23,6 +23,117 @@ founder_inputs_required: 2   # passages marked [À COMPLÉTER PAR YVANA]
 
 ---
 
+## Leçon simple
+
+### Une seule question pour commencer
+Avant de chercher une idée de business, réponds à une question :
+
+**Qui est-ce que tu veux devenir ?**
+
+Ça a l'air simple. Mais beaucoup de gens n'y ont jamais répondu. Ils ont répondu à d'autres questions à la place : « Qu'est-ce qui marche en ce moment ? », « Qu'est-ce que les autres font ? ».
+
+Dans cette leçon, tu écris une première réponse. Pas parfaite. Juste une première version.
+
+::: remember Ce que tu vas faire
+- Comprendre pourquoi la direction vient avant l'action.
+- Faire la différence entre *vouloir réussir* et *définir la réussite*.
+- Écrire ta vision avec 5 questions simples.
+:::
+
+### On ne construit pas un pont sans plan
+En construction, on ne coule pas le béton avant d'avoir les plans. Personne ne commence un pont en disant : « On verra de quel côté il arrive. »
+
+Pourtant, on fait souvent ça avec sa vie. On travaille. On apprend. On est occupé tout le temps. Mais on n'a pas décidé où on veut arriver.
+
+::: example Exemple imaginé
+Koffi suit trois formations en même temps : le montage vidéo, la comptabilité et le design. Il est très occupé. Mais il ne sait pas pourquoi il les suit. Au bout de six mois, il n'en a terminé aucune.
+:::
+
+Être occupé, ce n'est pas avancer. On peut courir très vite dans la mauvaise direction.
+
+::: quiz Petite question
+Qu'est-ce qui vient en premier ?
+- Travailler très dur, tout de suite. | Le travail compte beaucoup. Mais sans direction, tu dépenses ton énergie sans savoir pour quoi.
++ Savoir où tu veux aller. | La direction d'abord, puis l'action. On parle de l'action dans la leçon 6.
+:::
+
+### Le rêve des autres
+Sur ton téléphone, tu vois toute la journée la réussite des autres. Quelqu'un lance une marque de vêtements. Quelqu'un part étudier à l'étranger. Quelqu'un ouvre un restaurant.
+
+S'inspirer, c'est bien. Le problème arrive quand le rêve de quelqu'un d'autre devient le tien, sans que tu l'aies choisi.
+
+Alors tu as quatre rêves en même temps. Tu commences, tu abandonnes, tu recommences. Tu crois que ton problème, c'est la discipline. Souvent, le vrai problème, c'est que tu n'as jamais décidé où tu allais.
+
+> **[À COMPLÉTER PAR YVANA : 3 à 5 phrases sur un vrai moment à toi, par exemple des projets lancés parce qu'ils marchaient pour d'autres. Uniquement ce qui s'est vraiment passé. Sinon, supprime ce passage.]**
+
+### Vouloir réussir, ou définir la réussite
+Tout le monde veut réussir. Mais si on te demande : « Réussir, pour toi, ça veut dire quoi ? », la réponse est souvent floue : avoir de l'argent, être libre, être respecté.
+
+Ces réponses ne t'aident pas à décider quoi faire lundi matin.
+
+::: remember À retenir
+**Vouloir réussir**, c'est un sentiment.
+**Définir la réussite**, c'est une décision.
+:::
+
+::: example Trois personnes, trois réussites (exemples imaginés)
+- Pour Aya, réussir, c'est créer une entreprise qui emploie beaucoup de monde.
+- Pour Moussa, c'est avoir un métier stable qu'il aime, et du temps pour sa famille.
+- Pour Fatou, c'est régler un problème de son quartier, comme l'accès à l'eau.
+:::
+
+Personne n'a tort. Mais ils ne vont pas au même endroit. Ils ne feront pas les mêmes études. Ils ne prendront pas les mêmes risques.
+
+::: quiz Petite question
+Laquelle de ces phrases **définit** la réussite ?
+- « Je veux réussir dans la vie. » | C'est un souhait. Il ne t'aide pas encore à choisir.
+- « Je veux être riche. » | C'est encore flou : riche comment, pour faire quoi ?
++ « Je veux un métier stable dans la santé, et rentrer chez moi à 18 h. » | C'est précis. Avec ça, tu peux dire oui ou non à une opportunité.
+:::
+
+### Ta vision est une boussole
+Une vision personnelle, ce n'est pas une belle phrase à mettre au mur. C'est un outil pour décider.
+
+Quand une opportunité arrive, pose-toi une question :
+
+**Est-ce que ça me rapproche de la personne que je veux devenir, ou est-ce que ça m'en éloigne ?**
+
+::: example Exemple imaginé
+Aya veut créer une entreprise de transport. On lui propose un travail de vendeuse le week-end, dans une boutique de téléphones. Est-ce que ça l'éloigne ? Pas forcément : elle va apprendre à parler aux clients. Elle peut dire oui en sachant pourquoi.
+:::
+
+Sans vision, toutes les opportunités ont l'air bonnes. Avec une vision, tu sais dire non.
+
+Et ta vision a le droit de changer. C'est une boussole, pas une prison.
+
+### Cinq questions pour écrire ta vision
+Prends 30 minutes, un carnet ou ton téléphone. Réponds à ces cinq questions :
+
+- **Qui je veux devenir ?** Pas un titre comme « PDG ». Décris la personne : comment elle pense, ce qu'elle sait faire.
+- **Quel travail je veux faire ?** Seul ou en équipe ? Avec mes mains, des chiffres, des gens, des idées ?
+- **À quels problèmes je veux contribuer ?** Pas tout régler. Contribuer.
+- **Quelles compétences me manquent ?**
+- **À quoi ressemble un mardi ordinaire, dans cinq ans ?** Pas les vacances. Un jour normal.
+
+::: example Une réponse possible (exemple imaginé)
+« Dans cinq ans, un mardi, je me lève à 6 h. Je vais à mon atelier de couture. Je travaille avec deux apprenties. L'après-midi, je réponds aux commandes sur WhatsApp. Je rentre à 19 h. »
+:::
+
+Pour chaque réponse, demande-toi : **est-ce que c'est moi qui veux ça, ou ce que les autres attendent de moi ?**
+
+Sois honnête. Pas besoin d'impressionner : personne d'autre n'a besoin de lire ça.
+
+### À toi maintenant
+::: try Ton exercice
+Écris ta vision personnelle, version 1, dans l'exercice juste en dessous. Tu peux l'enregistrer et la changer plus tard.
+:::
+
+Tu n'as pas besoin de toutes les réponses aujourd'hui. Tu as besoin d'une première version.
+
+> **[À COMPLÉTER PAR YVANA, facultatif : une phrase sur ce que ta propre vision t'aide à décider aujourd'hui. Seulement si c'est vrai.]**
+
+Dans la leçon 2, on regarde ce que tu as déjà : tes connaissances, tes compétences, ton expérience.
+
 ## 1. Miniature
 
 - **Concept :** Yvana en plan rapproché, regard caméra, expression calme et sérieuse (pas de bouche ouverte « choquée »). À côté d'elle, un carnet ouvert avec une seule ligne manuscrite, raturée puis réécrite.

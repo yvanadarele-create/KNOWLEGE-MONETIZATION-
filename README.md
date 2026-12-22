@@ -8,7 +8,7 @@ This repository holds everything for the course:
 
 | Folder | What is in it |
 |---|---|
-| `content/lessons/` | The six video scripts, in French and English, plus a guide to the series |
+| `content/lessons/` | The six lessons, in French and English: a simple, step-by-step lesson for learners, then the video script. Plus a guide to the series |
 | `server/` | The backend: accounts, lessons, saved exercises and access to the paid lessons |
 | `site/` | The website learners use: plain HTML, CSS and JavaScript, with no build step |
 | `docs/planning/` | The strategy, the plan and earlier notes |
@@ -19,6 +19,18 @@ This repository holds everything for the course:
 - **Access to the paid lessons** is given in one of two ways. Until payments are connected, the only way is an admin command that records who gave it and why. Nothing sent from a browser can unlock anything.
 - **Exercises** are saved every time. The server, never the browser, checks whether an exercise is complete and says what is missing.
 - **No lesson can be published while a passage reserved for Yvana's own story is still empty.** The scripts invent no story of hers.
+
+## How a lesson is written
+
+Each lesson file starts with a **simple lesson** (`## Leçon simple` in French, `## Simple lesson` in English). That is what learners read on the site, one step at a time. The video script follows it and is used for filming.
+
+In the simple lesson:
+
+- each `### Heading` starts a new step;
+- `::: example Label`, `::: remember Label` and `::: try Label` open a box, and `:::` closes it;
+- `::: quiz Label` opens a quick question: the question on the first line, then one answer per line, `- wrong answer | why` or `+ right answer | why`. The reason shows once the learner picks an answer.
+
+Every example made up for teaching says so ("Exemple imaginé", "Imagined example"). The places kept for Yvana's own stories stay in the simple lesson too, so a lesson cannot be published until they are written: the import refuses a simple lesson that leaves one out.
 
 ## Run it on your computer
 

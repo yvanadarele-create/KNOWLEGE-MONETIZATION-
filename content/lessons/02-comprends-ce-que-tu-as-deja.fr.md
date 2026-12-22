@@ -23,6 +23,109 @@ founder_inputs_required: 1
 
 ---
 
+## Leçon simple
+
+### Le point de départ est peut-être déjà là
+Quand on veut changer de vie, on se dit souvent : « Il faut que j'apprenne quelque chose de nouveau. »
+
+Apprendre, c'est bien. Mais tu as peut-être déjà beaucoup de choses. Tu ne les as juste jamais regardées.
+
+Dans la leçon 1, tu as écrit où tu veux arriver. Ici, tu regardes d'où tu pars.
+
+::: remember Ce que tu vas faire
+- Séparer 4 choses : connaissances, compétences, expérience, intérêts.
+- Trouver tes compétences cachées.
+- Faire la liste de ce qui te manque vraiment.
+:::
+
+### Quatre choses différentes
+Quand on dit « ce que je sais », on mélange souvent quatre choses :
+
+- **Tes connaissances** : ce que tu comprends. Par exemple : comment marche un budget, les règles du foot, comment on cultive le manioc.
+- **Tes compétences** : ce que tu sais *faire*. Par exemple : monter une vidéo, vendre, réparer un téléphone, expliquer un cours.
+- **Ton expérience** : ce que tu as vécu et qui t'a appris quelque chose. Par exemple : un petit boulot, aider dans le commerce de la famille, gérer une association.
+- **Tes intérêts** : les sujets vers lesquels tu reviens tout seul. Ce que tu regardes et lis sans que personne ne te le demande.
+
+Beaucoup de gens disent : « Je n'ai rien. » C'est rarement vrai. Personne ne leur a juste demandé de faire la liste.
+
+::: quiz Petite question
+« Je sais réparer l'écran d'un téléphone. » C'est…
+- une connaissance. | Une connaissance, c'est ce que tu comprends. Ici, tu sais le *faire*.
++ une compétence. | Tu sais le faire de tes mains : c'est une compétence.
+- un intérêt. | Un intérêt, c'est un sujet qui t'attire. Ici, c'est quelque chose que tu sais faire.
+:::
+
+### Les compétences cachées
+Une compétence apprise à un endroit peut servir ailleurs. On dit qu'elle est **transférable**.
+
+::: example Exemple imaginé
+Mariam aide sa mère à la boutique depuis cinq ans. Elle dit : « Je ne connais rien au business. »
+Pourtant, elle sait gérer un stock. Elle sait parler aux clients difficiles. Elle sait ce qui se vend à chaque saison. Elle rend la monnaie vite et juste.
+Ce sont des compétences. Elle ne les avait jamais appelées comme ça.
+:::
+
+::: example Un autre exemple imaginé
+Yao explique toujours les exercices à ses camarades avant les examens. Ça s'appelle la pédagogie. Ça peut devenir une formation, des vidéos, un métier.
+:::
+
+> **[À COMPLÉTER PAR YVANA : 3 à 5 phrases sur une compétence apprise dans un domaine qui t'a servi dans un autre (par exemple, si c'est vrai : ce que le génie civil t'apporte dans tes projets technologiques). Uniquement du vécu. Sinon, supprime ce passage.]**
+
+### Savoir, ou savoir faire ?
+Il y a une différence entre *savoir* une chose et savoir *la faire*.
+
+::: example Exemple imaginé
+Ibrahim a regardé dix vidéos sur la photo. Il connaît les mots : ouverture, vitesse, lumière. Un client lui demande une belle photo de ses chaussures, dans une boutique sombre. Est-ce qu'il y arrive ? Il ne le sait pas encore : il n'a jamais essayé.
+:::
+
+Le test est simple : **as-tu une preuve ?** Quelque chose que tu as fait, que quelqu'un peut voir. Un projet, un résultat, un client, même petit.
+
+- Avec une preuve, c'est une **compétence**.
+- Sans preuve, c'est une **connaissance**. C'est un bon début, mais pas encore une base pour construire.
+
+::: remember À retenir
+Regarder des tutoriels donne l'impression de savoir. La preuve, c'est ce que tu as déjà fait.
+:::
+
+::: quiz Petite question
+Awa a coiffé cinq clientes le mois dernier, et elles l'ont payée. Sa compétence a-t-elle une preuve ?
++ Oui. | Cinq clientes servies et payées : c'est une preuve que quelqu'un peut vérifier.
+- Non, il lui faut un diplôme. | Un diplôme est une preuve possible, mais pas la seule. Un travail fait pour de vrais clients compte aussi.
+:::
+
+### Ce qui te manque, vraiment
+Maintenant, regarde ce qui manque. Pas tout ce qui manque : seulement ce qui manque **pour ta vision** de la leçon 1.
+
+Pose-toi trois questions :
+
+- Quelles compétences sont indispensables pour devenir la personne que j'ai décrite ?
+- Lesquelles j'ai déjà, même un peu ?
+- Lesquelles je n'ai pas du tout ?
+
+Ce que tu ne sais pas faire n'est pas une honte. C'est une liste de travail. Une liste courte et précise aide plus qu'un vague « je ne suis pas prêt ».
+
+### Apprendre en faisant
+Pour chaque manque, cherche **la plus petite action possible cette semaine**.
+
+::: example Exemple
+Pas : « devenir développeur web ».
+Plutôt : « faire une page web simple et la montrer à une personne ».
+:::
+
+Fais, puis demande un avis. C'est comme ça qu'une connaissance devient une compétence.
+
+::: quiz Petite question
+Quelle action est la plus utile cette semaine ?
+- « Devenir bon en marketing. » | C'est un but, pas une action. Tu ne sauras pas quand c'est fait.
++ « Écrire trois messages pour vendre mes jus, et demander à deux amis lequel est le plus clair. » | C'est petit, concret, et tu reçois un avis tout de suite.
+:::
+
+### À toi maintenant
+::: try Ton exercice
+Fais ton inventaire dans l'exercice en dessous : tes connaissances, tes compétences avec une preuve, tes expériences, tes intérêts. Puis tes manques les plus importants pour ta vision, avec une petite action pour chacun.
+:::
+
+Dans la leçon 3, on lève les yeux : on apprend à voir les problèmes autour de nous.
+
 ## 1. Miniature
 - **Concept :** Yvana à côté d'une feuille couverte de post-it organisés en quatre colonnes, la moitié déjà remplie.
 - **Texte :** **TU SAIS DÉJÀ PLUS**

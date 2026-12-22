@@ -23,6 +23,95 @@ founder_inputs_required: 1
 
 ---
 
+## Leçon simple
+
+### Une idée, c'est gratuit
+Tout le monde a des idées. Dans un taxi, sous la douche, à 2 h du matin.
+
+Ce qui est rare, c'est une idée qui aide vraiment quelqu'un. Assez pour que la personne revienne, en parle autour d'elle, et accepte de payer.
+
+Dans cette leçon, tu prends un problème de ton journal (leçon 3) et tu commences à imaginer une réponse.
+
+::: remember Ce que tu vas faire
+- Faire la différence entre idée, solution et business.
+- Décrire ton client précis.
+- Écrire tes hypothèses, et trouver la plus risquée.
+:::
+
+### Idée, solution, business
+Trois mots qu'on mélange souvent. Voici le même exemple, à trois niveaux.
+
+::: example Exemple imaginé : les repas des étudiants
+**Une idée :** « Et si on livrait les repas des étudiants ? »
+**Une solution :** « Les étudiants de ce campus perdent une heure chaque midi pour trouver à manger pas cher. Ils commandent le matin, et on livre à midi devant leur faculté. »
+**Un business :** la même solution, mais on sait combien coûte un repas, combien les étudiants peuvent payer, et comment les atteindre. Et des gens paient, assez pour que ça dure.
+:::
+
+À chaque niveau, des idées tombent. C'est normal. Mieux vaut qu'une idée tombe sur papier que six mois et toutes tes économies plus tard.
+
+::: quiz Petite question
+« Une appli pour aider les gens. » C'est…
++ une idée. | Il manque le problème précis et les personnes précises.
+- une solution. | Une solution dit quel problème elle règle, et pour qui.
+- un business. | Un business a des clients qui paient. Ici, il n'y a encore rien de ça.
+:::
+
+### Pour qui, exactement ?
+« Pour tout le monde », ce n'est pas une réponse. Quand on parle à tout le monde, on ne touche personne.
+
+Un client précis, tu peux le décrire :
+
+- Où est-il ? Que fait-il de ses journées ?
+- Quel problème vit-il, et à quelle fréquence ?
+- Qu'est-ce qu'il utilise aujourd'hui pour s'en sortir ?
+- Combien il dépense déjà, en argent ou en temps ?
+
+::: example Flou ou précis ?
+Flou : « les jeunes ».
+Précis : « les étudiantes de 2e année qui habitent loin du campus et mangent dehors à midi ».
+:::
+
+Si tu ne sais pas répondre, ce n'est pas grave. Ta prochaine étape, c'est d'aller parler à ce client. Pas de construire.
+
+### Ce que la personne gagne, et comment elle paie
+Trois questions transforment une solution en quelque chose qui peut durer :
+
+- **La proposition de valeur :** en une phrase, qu'est-ce que la personne *gagne* ? Du temps, de l'argent, de la tranquillité ? Parle de ce qu'elle gagne, pas de ce que ton produit fait.
+- **La livraison :** comment ta solution arrive jusqu'à elle ? En boutique, par WhatsApp, à domicile ? Qui fait quoi chaque jour ?
+- **Le paiement :** qui paie, combien, quand, et comment ? Espèces, mobile money, virement ? Si les gens aiment ta solution mais ne peuvent pas payer facilement, ça ne tient pas.
+
+Et une quatrième, souvent oubliée : **ce que tu gagnes sur chaque vente couvre-t-il ce que ça te coûte ?**
+
+::: example Exemple imaginé
+Un repas coûte 900 F à préparer et à livrer. Tu le vends 800 F. Chaque repas te fait perdre 100 F. Plus tu vends, plus tu perds.
+:::
+
+> **[À COMPLÉTER PAR YVANA : 3 à 5 phrases sur un moment où tu es passée d'une idée à des chiffres concrets (coûts, prix, fournisseurs), et ce que ça a changé. Uniquement du vécu. Sinon, supprime ce passage.]**
+
+### Tes hypothèses
+Tout ce que tu as écrit jusqu'ici, ce sont des **hypothèses** : des choses que tu crois vraies, mais que tu n'as pas encore vérifiées.
+
+::: example Exemples d'hypothèses
+- « Les étudiants paieraient 1 000 F pour un repas livré. »
+- « Ils commanderaient le matin. »
+- « Je peux préparer cinquante repas par jour. »
+:::
+
+Écris-les toutes. Puis demande-toi : **laquelle, si elle est fausse, fait tomber tout le reste ?** C'est la plus risquée. C'est elle qu'on teste en premier, dans la leçon 6.
+
+::: quiz Petite question
+Pour les repas livrés, quelle hypothèse est la plus risquée ?
++ « Les étudiants paieraient 1 000 F pour un repas livré. » | Si personne ne paie ce prix, tout le reste ne sert à rien.
+- « Je peux trouver un joli nom. » | Un nom se change facilement. Si c'est faux, rien ne tombe.
+:::
+
+### À toi maintenant
+::: try Ton exercice
+Dans l'exercice en dessous, choisis un problème de ton journal et écris ta page solution : le client précis, ce qu'il gagne en une phrase, la livraison, le paiement, le coût d'une unité, et tes hypothèses, avec la plus risquée.
+:::
+
+Dans la leçon 5, une autre question : est-ce que ce projet vaut la peine d'être construit, pour toi ?
+
 ## 1. Miniature
 - **Concept :** Yvana tient une ampoule en papier dans une main ; dans l'autre, une petite pile d'objets concrets (un carnet de commandes, un téléphone, une pièce).
 - **Texte :** **IDÉE ≠ BUSINESS**

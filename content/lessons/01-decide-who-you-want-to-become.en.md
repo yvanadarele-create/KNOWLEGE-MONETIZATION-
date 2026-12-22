@@ -22,6 +22,117 @@ founder_inputs_required: 2
 
 ---
 
+## Simple lesson
+
+### One question to start
+Before you look for a business idea, answer one question:
+
+**Who do you want to become?**
+
+It sounds simple. But many people have never answered it. They answered other questions instead: "What is working right now?", "What are other people doing?".
+
+In this lesson, you write a first answer. Not a perfect one. Just a first version.
+
+::: remember What you'll do
+- See why direction comes before action.
+- Tell the difference between *wanting success* and *defining success*.
+- Write your vision with 5 simple questions.
+:::
+
+### You don't build a bridge without a plan
+In construction, nobody pours concrete before the plans are ready. Nobody starts a bridge saying: "We'll see which side it lands on."
+
+Yet we often do this with our lives. We work. We learn. We are busy all the time. But we never decided where we want to arrive.
+
+::: example Imagined example
+Koffi takes three courses at once: video editing, accounting and design. He is very busy. But he doesn't know why he is taking them. After six months, he has finished none of them.
+:::
+
+Being busy is not the same as moving forward. You can run very fast in the wrong direction.
+
+::: quiz Quick question
+What comes first?
+- Working very hard, right away. | Work matters a lot. But without a direction, you spend your energy without knowing what for.
++ Knowing where you want to go. | Direction first, then action. Lesson 6 is about action.
+:::
+
+### Other people's dreams
+On your phone, you see other people's success all day. Someone launches a clothing brand. Someone goes to study abroad. Someone opens a restaurant.
+
+Getting inspired is good. The trouble starts when someone else's dream becomes yours, without you choosing it.
+
+Then you have four dreams at once. You start, you give up, you start something else. You think your problem is discipline. Often, the real problem is that you never decided where you were going.
+
+> **[TO BE COMPLETED BY YVANA: 3 to 5 sentences about a real moment of yours, for example projects started because they worked for other people. Only what really happened. Otherwise, delete this passage.]**
+
+### Wanting success, or defining it
+Everyone wants to succeed. But if someone asks you, "What does success mean for you?", the answer is often vague: having money, being free, being respected.
+
+Those answers don't help you decide what to do on Monday morning.
+
+::: remember Remember
+**Wanting success** is a feeling.
+**Defining success** is a decision.
+:::
+
+::: example Three people, three kinds of success (imagined examples)
+- For Aya, success means building a company that employs many people.
+- For Moussa, it means a steady job he likes, and time for his family.
+- For Fatou, it means fixing a problem in her neighbourhood, like access to water.
+:::
+
+None of them is wrong. But they are not going to the same place. They won't study the same things. They won't take the same risks.
+
+::: quiz Quick question
+Which sentence **defines** success?
+- "I want to succeed in life." | That's a wish. It doesn't help you choose yet.
+- "I want to be rich." | Still vague: rich how, to do what?
++ "I want a steady job in healthcare, and to be home by 6 pm." | That's precise. With it, you can say yes or no to an opportunity.
+:::
+
+### Your vision is a compass
+A personal vision is not a nice sentence to hang on the wall. It is a tool for deciding.
+
+When an opportunity comes, ask yourself one question:
+
+**Does this bring me closer to the person I want to become, or further away?**
+
+::: example Imagined example
+Aya wants to start a transport company. She is offered a weekend job selling phones in a shop. Does it take her further away? Not necessarily: she will learn to talk to customers. She can say yes, knowing why.
+:::
+
+Without a vision, every opportunity looks good. With a vision, you can say no.
+
+And your vision is allowed to change. It is a compass, not a prison.
+
+### Five questions to write your vision
+Take 30 minutes and a notebook or your phone. Answer these five questions:
+
+- **Who do I want to become?** Not a title like "CEO". Describe the person: how they think, what they can do.
+- **What kind of work do I want to do?** Alone or in a team? With my hands, numbers, people, ideas?
+- **Which problems do I want to help with?** Not fix everything. Help.
+- **Which skills am I missing?**
+- **What does an ordinary Tuesday look like, five years from now?** Not a holiday. A normal day.
+
+::: example A possible answer (imagined example)
+"Five years from now, on a Tuesday, I get up at 6. I go to my sewing workshop. I work with two apprentices. In the afternoon, I answer orders on WhatsApp. I get home at 7."
+:::
+
+For each answer, ask yourself: **is this what I want, or what other people expect of me?**
+
+Be honest. No need to impress anyone: nobody else needs to read this.
+
+### Your turn
+::: try Your exercise
+Write your personal vision, version 1, in the exercise just below. You can save it and change it later.
+:::
+
+You don't need every answer today. You need a first version.
+
+> **[TO BE COMPLETED BY YVANA, optional: one sentence about what your own vision helps you decide today. Only if it is true.]**
+
+In lesson 2, we look at what you already have: your knowledge, your skills, your experience.
+
 ## Thumbnail text
 **WHO DO YOU WANT TO BECOME?** (same image as the French version)
 

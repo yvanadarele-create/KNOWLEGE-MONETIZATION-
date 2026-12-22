@@ -20,6 +20,90 @@ founder_inputs_required: 1
 
 **Learning objective:** the learner can assess a project against five criteria (real value, link to their direction, personal edge, durability, honesty) and keep a single project instead of chasing several.
 
+## Simple lesson
+
+### Being able to build is not enough
+Today, with the internet and artificial intelligence, you can build a lot, fast: an app, a brand, an online shop.
+
+But being able to build is not the same as knowing **what** to build.
+
+The real question: what deserves the next few years of my life?
+
+::: remember What you'll do
+- Run your projects through a 5-question filter.
+- Avoid the trap of too many projects.
+- Choose one project, and say why.
+:::
+
+### Earning money, and creating value
+Earning money is not a problem. Paying rent, helping your family, being independent: these matter.
+
+But if your only question is "how do I make money fast?", you may chase every new trend and give up as soon as it gets hard.
+
+A project that matters does **both**: it creates real value for someone, and over time it lets you make an honest living from it.
+
+### The 5-question filter
+For each project, ask these five questions:
+
+- **Does it create real value?** Does it solve a real problem from your journal?
+- **Does it bring you closer to your direction?** Does it look like the person in your vision (lesson 1)?
+- **Do you have an advantage?** Do your skills, experience or network (lesson 2) put you ahead of most people?
+- **Can it last?** Will people still need it in three years? Can you run it without burning out?
+- **Can you do it honestly?** Without lying to customers, without promising what you can't deliver, without harming anyone.
+
+You don't need a perfect score. But if a project fails several questions, be careful.
+
+::: example Imagined example
+Koffi is choosing between two projects.
+**Reselling copied watches as brand-name ones:** maybe fast money. But he lies to customers. Honesty: 1 out of 3. The project is out.
+**Repairing phones near his university:** students need it every week, and he can already do it. Value: 3. Advantage: 3.
+:::
+
+### Honesty, on its own
+The fifth question stands apart. Today, it is easy to make a project look bigger or more finished than it is. But trust, once lost, is very hard to rebuild.
+
+> **[TO BE COMPLETED BY YVANA: 3 to 5 sentences about why honesty about what is done and what isn't matters to you in your projects. Only what you lived. Otherwise, delete this passage.]**
+
+::: quiz Quick question
+A page says "10,000 happy customers" when the project has just started. What do you think?
+- It's normal, everyone does it. | That's no reason. Customers who find out about the lie don't come back.
++ It's a lie, and it destroys trust. | Better to say "we're just starting" than to invent numbers.
+:::
+
+### The trap of too many projects
+Having five projects at once seems smart: "If one doesn't work, another will."
+
+In reality, every project needs time and attention. If your time is split five ways, each project moves five times slower. None gets far enough to show whether it could work.
+
+Choosing one project doesn't mean dropping the others forever. You put them on a **"later"** list, with a date to think about them again.
+
+::: remember Remember
+Saying no to good ideas is often what lets one of them go all the way.
+:::
+
+::: quiz Quick question
+Aminata has four projects going. None of them is moving. What do you advise?
+- Add a fifth, just in case. | Her time would be split even more. Each project would move even slower.
++ Keep one, and put the other three on a "later" list. | She gives one project the time to get far enough to see if it works.
+:::
+
+### Choose
+In practice:
+
+- Write down all your projects and ideas.
+- Score each one from 1 to 3 on the five questions.
+- Keep **only one**: the one that creates the most value, looks most like you, and where you have the best advantage.
+- Put the others on the "later" list.
+
+It may not be the most exciting one. It is often the most solid.
+
+### Your turn
+::: try Your exercise
+In the exercise below, score your projects on the five questions, choose one, and write why. Use your vision (lesson 1) and your inventory (lesson 2).
+:::
+
+In lesson 6, we stop working on paper. We go and test your riskiest assumption, with real people.
+
 ## Thumbnail text
 **ONE. THE RIGHT ONE.**
 

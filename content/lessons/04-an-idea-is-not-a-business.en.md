@@ -20,6 +20,95 @@ founder_inputs_required: 1
 
 **Learning objective:** the learner can tell an idea, a solution and a business apart; describe a specific customer, a value proposition, a way to deliver and a way to get paid; and spot their riskiest assumptions.
 
+## Simple lesson
+
+### Ideas are free
+Everyone has ideas. In a taxi, in the shower, at 2 am.
+
+What is rare is an idea that really helps someone. Enough for that person to come back, tell others, and agree to pay.
+
+In this lesson, you take one problem from your journal (lesson 3) and start imagining an answer.
+
+::: remember What you'll do
+- Tell the difference between an idea, a solution and a business.
+- Describe your precise customer.
+- Write down your assumptions, and find the riskiest one.
+:::
+
+### Idea, solution, business
+Three words people often mix up. Here is the same example at three levels.
+
+::: example Imagined example: student meals
+**An idea:** "What if we delivered meals to students?"
+**A solution:** "Students on this campus lose an hour every lunchtime looking for affordable food. They order in the morning, and we deliver at noon outside their faculty."
+**A business:** the same solution, but we know what a meal costs, what students can pay, and how to reach them. And people pay, enough for it to last.
+:::
+
+At each level, some ideas fall. That's normal. Better for an idea to fall on paper than six months and all your savings later.
+
+::: quiz Quick question
+"An app to help people." That is…
++ an idea. | It is missing the precise problem and the precise people.
+- a solution. | A solution says which problem it solves, and for whom.
+- a business. | A business has customers who pay. There is none of that here yet.
+:::
+
+### For whom, exactly?
+"For everyone" is not an answer. When you talk to everyone, you reach no one.
+
+A precise customer is someone you can describe:
+
+- Where are they? What do their days look like?
+- Which problem do they live, and how often?
+- What do they use today to cope?
+- How much do they already spend, in money or time?
+
+::: example Vague or precise?
+Vague: "young people".
+Precise: "second-year students who live far from campus and eat out at lunchtime".
+:::
+
+If you can't answer, that's fine. Your next step is to go and talk to that customer. Not to build.
+
+### What the person gains, and how they pay
+Three questions turn a solution into something that can last:
+
+- **The value proposition:** in one sentence, what does the person *gain*? Time, money, peace of mind? Talk about what they gain, not what your product does.
+- **Delivery:** how does your solution reach them? In a shop, through WhatsApp, at home? Who does what each day?
+- **Payment:** who pays, how much, when, and how? Cash, mobile money, bank transfer? If people love your solution but can't pay easily, it won't hold.
+
+And a fourth, often forgotten: **does what you earn on each sale cover what it costs you?**
+
+::: example Imagined example
+A meal costs 900 F to make and deliver. You sell it for 800 F. Each meal loses you 100 F. The more you sell, the more you lose.
+:::
+
+> **[TO BE COMPLETED BY YVANA: 3 to 5 sentences about a time you went from an idea to real numbers (costs, prices, suppliers), and what that changed. Only what you lived. Otherwise, delete this passage.]**
+
+### Your assumptions
+Everything you've written so far is an **assumption**: something you believe is true, but haven't checked yet.
+
+::: example Examples of assumptions
+- "Students would pay 1,000 F for a delivered meal."
+- "They would order in the morning."
+- "I can make fifty meals a day."
+:::
+
+Write them all down. Then ask: **which one, if it is wrong, brings everything else down?** That's the riskiest. It's the one you test first, in lesson 6.
+
+::: quiz Quick question
+For delivered meals, which assumption is the riskiest?
++ "Students would pay 1,000 F for a delivered meal." | If nobody pays that price, nothing else matters.
+- "I can find a nice name." | A name is easy to change. If it's wrong, nothing falls.
+:::
+
+### Your turn
+::: try Your exercise
+In the exercise below, pick a problem from your journal and write your solution page: the precise customer, what they gain in one sentence, delivery, payment, the cost of one unit, and your assumptions, with the riskiest one marked.
+:::
+
+In lesson 5, a different question: is this project worth building, for you?
+
 ## Thumbnail text
 **IDEA ≠ BUSINESS**
 

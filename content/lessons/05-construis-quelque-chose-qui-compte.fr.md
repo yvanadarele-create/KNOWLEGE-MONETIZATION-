@@ -25,6 +25,90 @@ founder_inputs_required: 1
 
 ---
 
+## Leçon simple
+
+### Pouvoir construire ne suffit pas
+Aujourd'hui, avec Internet et l'intelligence artificielle, on peut construire beaucoup de choses, vite : une appli, une marque, une boutique en ligne.
+
+Mais pouvoir construire, ce n'est pas savoir **quoi** construire.
+
+La vraie question : qu'est-ce qui mérite que j'y passe les prochaines années ?
+
+::: remember Ce que tu vas faire
+- Passer tes projets au filtre de 5 questions.
+- Éviter le piège des projets multiples.
+- Choisir un seul projet, et dire pourquoi.
+:::
+
+### Gagner de l'argent, et créer de la valeur
+Gagner de l'argent, ce n'est pas un problème. Payer son loyer, aider sa famille, être indépendant : c'est important.
+
+Mais si ta seule question est « comment gagner de l'argent vite ? », tu risques de courir après chaque nouvelle mode, et d'abandonner dès que c'est dur.
+
+Un projet qui compte fait **les deux** : il crée une vraie valeur pour quelqu'un, et il te permet, avec le temps, d'en vivre honnêtement.
+
+### Le filtre des 5 questions
+Pour chaque projet, pose ces cinq questions :
+
+- **Crée-t-il une vraie valeur ?** Règle-t-il un vrai problème de ton journal ?
+- **Te rapproche-t-il de ta direction ?** Ressemble-t-il à la personne de ta vision (leçon 1) ?
+- **As-tu un avantage ?** Tes compétences, ton expérience, ton réseau (leçon 2) te placent-ils mieux que la moyenne ?
+- **Peut-il durer ?** Les gens en auront-ils encore besoin dans trois ans ? Peux-tu le faire sans t'épuiser ?
+- **Peux-tu le faire honnêtement ?** Sans mentir aux clients, sans promettre ce que tu ne peux pas tenir, sans nuire à quelqu'un.
+
+Pas besoin d'un score parfait. Mais si un projet échoue à plusieurs questions, méfie-toi.
+
+::: example Exemple imaginé
+Koffi hésite entre deux projets.
+**Revendre des montres copiées, en disant qu'elles sont de marque :** de l'argent vite, peut-être. Mais il ment aux clients. Honnêteté : 1 sur 3. Le projet est éliminé.
+**Réparer des téléphones près de son université :** les étudiants en ont besoin chaque semaine, et il sait déjà le faire. Valeur : 3. Avantage : 3.
+:::
+
+### L'honnêteté, à part
+La cinquième question est à part. Aujourd'hui, il est facile de faire paraître un projet plus grand ou plus fini qu'il ne l'est. Mais la confiance, une fois perdue, est très difficile à reconstruire.
+
+> **[À COMPLÉTER PAR YVANA : 3 à 5 phrases sur pourquoi l'honnêteté sur ce qui est fait et ce qui ne l'est pas compte pour toi dans tes projets. Uniquement du vécu. Sinon, supprime ce passage.]**
+
+::: quiz Petite question
+Une page dit « 10 000 clients satisfaits » alors que le projet vient de commencer. Qu'en penses-tu ?
+- C'est normal, tout le monde fait ça. | Ce n'est pas une raison. Les clients qui découvrent le mensonge ne reviennent pas.
++ C'est un mensonge, et ça détruit la confiance. | Mieux vaut dire « on commence » que d'inventer des chiffres.
+:::
+
+### Le piège des projets multiples
+Avoir cinq projets en même temps semble malin : « Si l'un ne marche pas, l'autre marchera. »
+
+En réalité, chaque projet a besoin de temps et d'attention. Si ton temps est divisé en cinq, chaque projet avance cinq fois moins vite. Aucun ne va assez loin pour savoir s'il pouvait marcher.
+
+Choisir un projet, ce n'est pas abandonner les autres pour toujours. Tu les mets sur une liste **« plus tard »**, avec une date pour y repenser.
+
+::: remember À retenir
+Dire non à de bonnes idées permet souvent à une seule d'aller au bout.
+:::
+
+::: quiz Petite question
+Aminata a quatre projets en cours. Aucun n'avance. Que lui conseilles-tu ?
+- En ajouter un cinquième, au cas où. | Son temps serait encore plus divisé. Chaque projet avancerait encore moins vite.
++ En garder un, et mettre les trois autres sur une liste « plus tard ». | Elle donne à un seul projet le temps d'aller assez loin pour savoir s'il marche.
+:::
+
+### Choisir
+Concrètement :
+
+- Écris tous tes projets et idées.
+- Note chacun de 1 à 3 sur les cinq questions.
+- Garde-en **un seul** : celui qui crée le plus de valeur, qui te ressemble le plus, et où tu as le meilleur avantage.
+- Mets les autres sur la liste « plus tard ».
+
+Ce ne sera peut-être pas le plus excitant. C'est souvent le plus solide.
+
+### À toi maintenant
+::: try Ton exercice
+Dans l'exercice en dessous, note tes projets avec les cinq questions, choisis-en un, et écris pourquoi. Appuie-toi sur ta vision (leçon 1) et ton inventaire (leçon 2).
+:::
+
+Dans la leçon 6, on arrête le papier. On va tester ton hypothèse la plus risquée, avec de vraies personnes.
+
 ## 1. Miniature
 - **Concept :** Yvana devant un mur de post-it de projets ; un seul post-it est détaché et tenu dans sa main.
 - **Texte :** **UN SEUL. LE BON.**
