@@ -1,0 +1,72 @@
+# De la direction à la création
+
+*Working title. The final brand name is Yvana's decision.*
+
+A short video course with practical exercises, in French and English, by Affriee Darele Yvana. It takes someone who has ambition but no direction to a first real project they have tested. There are six lessons. The first is free and the other five are the paid programme.
+
+This repository holds everything for the course:
+
+| Folder | What is in it |
+|---|---|
+| `content/lessons/` | The six video scripts, in French and English, plus a guide to the series |
+| `server/` | The backend: accounts, lessons, saved exercises and access to the paid lessons |
+| `site/` | The website learners use: plain HTML, CSS and JavaScript, with no build step |
+| `docs/planning/` | The strategy, the plan and earlier notes |
+
+## How it works
+
+- **The database decides who sees what.** Every learner request runs as a restricted role (`km_app`) that cannot read passwords, cannot unlock a paid lesson and cannot change or delete anyone's saved work. A paid lesson's text only leaves the database for someone with access. (This guards against a mistake in the server code. It is not a defence against SQL injection, which is prevented by passing every value as a parameter.)
+- **Access to the paid lessons** is given in one of two ways. Until payments are connected, the only way is an admin command that records who gave it and why. Nothing sent from a browser can unlock anything.
+- **Exercises** are saved every time. The server, never the browser, checks whether an exercise is complete and says what is missing.
+- **No lesson can be published while a passage reserved for Yvana's own story is still empty.** The scripts invent no story of hers.
+
+## Run it on your computer
+
+You need Node.js 22.18 or newer and a PostgreSQL database. The free Neon plan works.
+
+```powershell
+npm install
+copy .env.example .env    # then put your database address in .env
+npm run cli -- migrate
+npm run cli -- import     # loads the scripts as draft lessons
+npm start                 # http://localhost:4000
+```
+
+`npm start` reads `.env` only if your shell loads it. The simplest way is to set `DATABASE_URL` in the terminal before you run it.
+
+## Admin commands
+
+| Command | What it does |
+|---|---|
+| `npm run cli -- import` | Loads or updates the lessons from `content/lessons`. An edit adds a new version, and work already saved keeps pointing at the text the learner read. |
+| `npm run cli -- publish dtc-01 fr` | Publishes one lesson in one language. This is refused while a passage for Yvana is still empty. |
+| `npm run cli -- grant person@mail.com "Yvana" "Paid by mobile money, ref 123"` | Gives someone the paid programme. The reason is kept with the grant. |
+| `npm run cli -- revoke person@mail.com "Yvana" "Refunded"` | Takes access away. |
+
+## Put it online for free
+
+1. **Database: Neon.** Create a project and copy its connection string.
+2. **Backend and website: Render.** Choose *New → Blueprint* and pick this repository, which `render.yaml` describes. When Render asks, paste the Neon string as `DATABASE_URL`. The free service sleeps after 15 minutes without visitors, and the first visitor after that waits about a minute.
+3. **Optional: website on Vercel.** `vercel.json` serves `site/` and forwards `/v1/*` to the Render service. Put your Render address in it first. Vercel's free plan is for **non-commercial use only**, so once the course is sold, use Render alone (it serves the site too) or move to Vercel Pro.
+
+On each start the server applies any new database migrations. Before changing the database of a live course, take a backup from the Neon dashboard.
+
+## Tests
+
+```powershell
+npm test
+```
+
+The unit and site tests always run. The access-rule tests need a **throwaway** database, because they write to it:
+
+```powershell
+$env:TEST_DATABASE_URL = "postgres://…/a_throwaway_db"; npm test
+```
+
+## Not built yet
+
+- Payments. The provider is still to choose, and whether it accepts a business in Côte d'Ivoire must be checked first.
+- Video hosting. Until then each lesson page says the video is not online yet.
+- Email verification and password reset.
+- Certificates. These will be issued by Harmony Verify's certificate engine, which is a separate project.
+- Yvana's own stories in each script. Lessons stay unpublishable until they are written.
