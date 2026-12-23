@@ -37,6 +37,10 @@ Your first business doesn't need to be big. It needs to be **real**: someone pay
 ### Turn your idea into numbers
 An idea is a sentence. A business is numbers. Let's do the numbers of a small offer, step by step.
 
+::: flip Profit per sale
+The price, minus what one unit costs you. You only know it once you write both in real numbers.
+:::
+
 ::: example Imagined example
 Kofi wants to sell homemade juice at his university.
 - **Product:** a 50 cl bottle of ginger juice.
@@ -57,6 +61,10 @@ Kofi sells a bottle for 500 francs. It costs him 200 francs. He sells 20 bottles
 
 ### The presentation sells too
 My caramels came in a heart-shaped box. The box was part of the product. It made the caramels a gift, not just a snack.
+
+::: flip Presentation
+How your product looks and how it is given. A heart-shaped box turned caramels into a gift, and small details like that can let you charge a better price.
+:::
 
 Think about how your product looks, how it is given, and how people feel when they receive it. Small details can let you charge a better price.
 

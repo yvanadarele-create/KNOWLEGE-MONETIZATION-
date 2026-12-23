@@ -64,6 +64,10 @@ Here is something I learned from the book *The Psychology of Money*, by Morgan H
 
 **The bigger someone's success, the harder it is to copy.** Their success came from their time, their place, their luck and their identity. You don't have the same ones.
 
+::: flip Copying someone's success
+The bigger it is, the harder it is to copy: it came from their time, their place, their luck and their identity. Take their ways of thinking, not their life.
+:::
+
 So study people's path. Take their ways of thinking. But don't try to become them.
 
 ::: example Imagined example
@@ -83,6 +87,10 @@ What should you take from a successful person you admire?
 I learned with ChatGPT when it was new. Today I build with AI every day.
 
 Try AI tools in your daily life: to learn, to write, to build. If you want to build software, try tools like Claude Code or Codex. AI is not only for cheating at school. It can be your teacher and your assistant.
+
+::: flip AI in daily life
+Not only a way to cheat at school: it can be your teacher and your assistant, to learn, to write and to build.
+:::
 
 ### Your turn
 ::: try Your exercise

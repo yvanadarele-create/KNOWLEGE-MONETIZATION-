@@ -39,6 +39,10 @@ Aujourd'hui, je suis en deuxième année de génie civil, et je suis entrepreneu
 
 Mon rêve n'a pas changé. **La route a changé.**
 
+::: flip Un plan qui survit à l'échec
+Garder le rêve, changer la route. Un travail ou un détour peut faire partie de la route.
+:::
+
 ::: example Exemple imaginé
 Ibrahim veut ouvrir un restaurant mais n'a pas d'argent. Il prend un travail de cuisinier pendant deux ans. Il apprend le métier, économise chaque mois et se constitue une liste de clients fidèles. Ce travail n'est pas un détour. Il fait partie de la route.
 :::
@@ -63,6 +67,10 @@ En entrepreneuriat, aucun sentiment ne te protège, et il n'y a pas de « je sui
 
 ### Perdre beaucoup de fois
 J'ai construit cinq entreprises avant Harmony Verify. J'ai postulé deux fois à Y Combinator, un programme connu pour les startups. J'ai été refusée deux fois.
+
+::: flip Y Combinator
+Un programme connu pour les startups. J'ai postulé deux fois, j'ai été refusée deux fois, et je continue à construire.
+:::
 
 Je postule une troisième fois. Si je suis prise, ce serait 500 000 dollars d'investissement, environ 300 millions de francs CFA. Ça m'aiderait avec mon plus gros problème : être proche de mon marché, en Amérique, et rencontrer les bonnes personnes.
 

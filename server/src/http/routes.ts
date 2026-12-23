@@ -88,10 +88,10 @@ function requirePerson(ctx: RequestContext): Person {
 type LessonRow = {
   id: string; locale: Locale; series: string; position: number; stage: string; access: "free" | "paid";
   title: string; central_question: string; objective: string; duration_label: string | null;
-  video_url: string | null; current_version: number;
+  video_url: string | null; audio_url: string | null; current_version: number; product: string;
 };
 const LESSON_COLUMNS = `id, locale, series, position, stage, access, title, central_question, objective,
-                        duration_label, video_url, current_version`;
+                        duration_label, video_url, audio_url, current_version, product`;
 const lessonSummary = (l: LessonRow) => ({
   id: l.id, locale: l.locale, series: l.series, position: l.position, stage: l.stage, access: l.access, title: l.title,
   centralQuestion: l.central_question, objective: l.objective, duration: l.duration_label,
@@ -112,6 +112,27 @@ async function readableLessons(tx: Queryable, locale: Locale): Promise<Set<strin
        JOIN lessons l ON l.id = c.lesson_id AND l.locale = c.locale AND l.current_version = c.version
       WHERE c.locale = $1`, [locale]);
   return new Set(rows.map((r) => r.lesson_id));
+}
+
+/**
+ * Why a lesson the database would not serve is closed: the paid programme, or
+ * an earlier lesson of the course whose exercise is not done yet. Only the
+ * first such lesson is named, because it is the next thing to do.
+ */
+async function lockReason(tx: Queryable, l: LessonRow, signedIn: boolean) {
+  if (l.access === "paid") {
+    const e = await tx.query(`SELECT 1 FROM entitlements WHERE product = $1 AND revoked_at IS NULL`, [l.product]);
+    if (e.rowCount === 0) return { kind: "paid" as const };
+  }
+  const { rows } = await tx.query<{ id: string; position: number; title: string }>(
+    `SELECT e.id, e.position, e.title FROM lessons e
+      WHERE e.series = $1 AND e.locale = $2 AND e.status = 'published' AND e.position < $3
+        AND NOT EXISTS (SELECT 1 FROM submissions s WHERE s.lesson_id = e.id AND s.meets_criteria)
+      ORDER BY e.position LIMIT 1`, [l.series, l.locale, l.position]);
+  const first = rows[0];
+  return first
+    ? { kind: "order" as const, signedIn, lesson: { id: first.id, position: first.position, title: first.title } }
+    : { kind: "order" as const, signedIn, lesson: null };
 }
 
 export function registerRoutes(router: Router, deps: Deps): void {
@@ -210,6 +231,7 @@ export function registerRoutes(router: Router, deps: Deps): void {
         `SELECT body_md, assignment, version FROM lesson_contents WHERE lesson_id = $1 AND locale = $2 AND version = $3`,
         [lesson.id, locale, lesson.current_version]);
       const c = content.rows[0];
+      const lockedBy = c ? null : await lockReason(tx, lesson, person !== null);
       let latest = null;
       if (c && person) {
         const s = await tx.query<{ revision: number; answers: unknown; meets_criteria: boolean; criteria_report: unknown; created_at: Date }>(
@@ -221,7 +243,9 @@ export function registerRoutes(router: Router, deps: Deps): void {
       return {
         ...lessonSummary(lesson),
         videoUrl: c ? lesson.video_url : null,
+        audioUrl: c ? lesson.audio_url : null,
         locked: !c,
+        lockedBy,
         body: c ? c.body_md : null,
         assignment: c ? publicAssignment(c.assignment, locale) : null,
         contentVersion: c ? c.version : null,
@@ -245,7 +269,7 @@ export function registerRoutes(router: Router, deps: Deps): void {
       if (!c) {
         const exists = await tx.query(`SELECT 1 FROM lessons WHERE id = $1 AND locale = $2 AND status = 'published'`, [lessonId, locale]);
         if (exists.rowCount === 0) throw new NotFound("No such lesson.");
-        throw new Forbidden("This lesson is part of the paid programme.");
+        throw new Forbidden("This lesson is not open to you yet: the paid programme, or an earlier exercise still to do.");
       }
       let answers: Record<string, unknown>;
       try {

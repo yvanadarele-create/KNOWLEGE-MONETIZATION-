@@ -1,7 +1,7 @@
 import { api, ApiError } from "./api.js";
 import { getLocale, setLocale, t } from "./i18n.js";
 import { buildExercise, el } from "./exercise.js";
-import { objectiveHtml, renderScript, reportLabel } from "./lib.js";
+import { flashcards, objectiveHtml, renderScript, reportLabel } from "./lib.js";
 
 /**
  * The site: a hash router and one function per page.
@@ -156,6 +156,66 @@ function video(url) {
   return el("p", {}, el("a", { href: url, rel: "noopener", target: "_blank" }, t("videoLink")));
 }
 
+/** The spoken summary, when the founder has added one for this lesson. */
+function listen(url) {
+  return el("section", { class: "listen", "aria-labelledby": "listen-title" },
+    el("h2", { id: "listen-title" }, t("listenTitle")),
+    el("p", { class: "hint" }, t("listenLead")),
+    el("audio", { src: url, controls: true, preload: "none" }));
+}
+
+/**
+ * Flashcards to review the lesson: one card at a time, turned over with a
+ * button. "Again" sends the card to the end of the deck, "I knew it" takes
+ * it out. Nothing is saved: this is practice, not the exercise.
+ */
+function deck(cards) {
+  if (cards.length < 2) return null;
+  let queue = [];
+  let turned = false;
+  const count = el("p", { class: "step-count", "aria-live": "polite" });
+  const front = el("span", { class: "flip-face flip-front" });
+  const back = el("span", { class: "flip-face flip-back" });
+  const card = el("button", { type: "button", class: "flip deck-card", "aria-pressed": "false", onclick: () => turn(!turned) }, front, back);
+  const hint = () => el("span", { class: "flip-hint" }, t("flipHint"));
+  const knew = el("button", { type: "button", class: "primary", onclick: () => answer(true) }, t("deckKnew"));
+  const again = el("button", { type: "button", class: "quiet", onclick: () => answer(false) }, t("deckAgain"));
+  const answers = el("div", { class: "step-nav" }, again, knew);
+  const done = el("p", { class: "notice ok", hidden: true });
+  const restart = el("button", { type: "button", class: "quiet", hidden: true, onclick: () => start() }, t("deckRestart"));
+
+  function turn(on) {
+    turned = on;
+    card.setAttribute("aria-pressed", String(on));
+    answers.hidden = !on;
+  }
+  function show() {
+    const c = queue[0];
+    if (!c) {
+      card.hidden = true; answers.hidden = true; count.textContent = "";
+      done.textContent = t("deckDone", cards.length); done.hidden = false; restart.hidden = false;
+      return;
+    }
+    card.hidden = false; done.hidden = true; restart.hidden = true;
+    front.replaceChildren(c.kind === "step" ? t("deckStep", c.front) : c.front, hint());
+    back.textContent = c.back;
+    count.textContent = t("deckOf", cards.length - queue.length + 1, cards.length);
+    turn(false);
+  }
+  function answer(known) {
+    const c = queue.shift();
+    if (!known) queue.push(c);
+    show();
+    card.focus();
+  }
+  function start() { queue = [...cards]; show(); }
+  start();
+  return el("section", { class: "deck", "aria-labelledby": "deck-title" },
+    el("h2", { id: "deck-title" }, t("deckTitle")),
+    el("p", { class: "hint" }, t("deckLead")),
+    count, card, answers, done, restart);
+}
+
 function resultView(assignment) {
   return (result, err) => {
     if (err) {
@@ -202,6 +262,7 @@ function steps(prose) {
   }
   function show() {
     parts.forEach((p, i) => { p.hidden = !all && i !== at; });
+    prose.classList.toggle("all", all);
     head.hidden = all;
     nav.hidden = all;
     toggle.textContent = all ? t("stepShowSteps") : t("stepShowAll");
@@ -221,8 +282,30 @@ function steps(prose) {
     }
   }
   show();
-  return el("div", { class: "stepper" }, head, prose, nav, toggle);
+  const stepper = el("div", { class: "stepper" }, head, prose, nav, toggle);
+  // Arrow keys and a swipe also turn the cards, except while typing.
+  stepper.addEventListener("keydown", (e) => {
+    if (all || e.target.closest("input, textarea, select")) return;
+    if (e.key === "ArrowRight" && at < parts.length - 1) { e.preventDefault(); go(at + 1); }
+    if (e.key === "ArrowLeft" && at > 0) { e.preventDefault(); go(at - 1); }
+  });
+  let x0 = null;
+  prose.addEventListener("touchstart", (e) => { x0 = e.touches.length === 1 ? e.touches[0].clientX : null; }, { passive: true });
+  prose.addEventListener("touchend", (e) => {
+    if (all || x0 === null) return;
+    const dx = e.changedTouches[0].clientX - x0;
+    x0 = null;
+    if (Math.abs(dx) < 60) return;
+    go(dx < 0 ? at + 1 : at - 1);
+  });
+  return stepper;
 }
+
+/** A flip card inside a lesson step turns over and back. */
+main.addEventListener("click", (event) => {
+  const flip = event.target.closest?.(".prose .flip");
+  if (flip) flip.setAttribute("aria-pressed", String(flip.getAttribute("aria-pressed") !== "true"));
+});
 
 /** A quick question: the explanation appears once the learner picks an answer. */
 main.addEventListener("click", (event) => {
@@ -267,6 +350,17 @@ async function lesson(id) {
     ),
   );
 
+  if (data.locked && data.lockedBy?.kind === "order") {
+    const before = data.lockedBy.lesson;
+    main.replaceChildren(head, el("section", { class: "locked" },
+      el("h2", {}, t("lockedOrderTitle")),
+      before ? el("p", {}, t("lockedOrder", before.position, before.title)) : null,
+      !data.lockedBy.signedIn ? el("p", {}, t("lockedOrderSignedOut")) : null,
+      before ? el("p", {}, el("a", { class: "primary", href: `#/lesson/${before.id}` }, t("lockedOrderGo"))) : null,
+      !data.lockedBy.signedIn ? el("p", {}, el("a", { href: `#/signin?next=${encodeURIComponent(id)}` }, t("navSignIn"))) : null,
+    ));
+    return;
+  }
   if (data.locked) {
     main.replaceChildren(head, el("section", { class: "locked" },
       el("h2", {}, t("lockedTitle")),
@@ -281,6 +375,7 @@ async function lesson(id) {
     el("h2", { id: "script-title" }, t("scriptTitle")));
   const body = el("div", { class: "prose" });
   body.innerHTML = renderScript(data.body); // escaped inside renderScript
+  for (const front of body.querySelectorAll(".flip-front")) front.append(el("span", { class: "flip-hint" }, t("flipHint")));
   script.append(steps(body));
 
   const signedIn = Boolean(learner());
@@ -303,9 +398,13 @@ async function lesson(id) {
 
   const nav = el("nav", { class: "lesson-nav", "aria-label": t("navLessons") },
     el("a", { href: "#/" }, t("backToPath")),
-    nextLesson ? el("a", { href: `#/lesson/${nextLesson.id}` }, `${t("nextLesson")}${getLocale() === "fr" ? " : " : ": "}${nextLesson.title}`) : null);
+    nextLesson && nextLesson.unlocked
+      ? el("a", { href: `#/lesson/${nextLesson.id}` }, `${t("nextLesson")}${getLocale() === "fr" ? " : " : ": "}${nextLesson.title}`)
+      : nextLesson ? el("span", { class: "hint" }, t("nextLocked")) : null);
 
-  main.replaceChildren(head, video(data.videoUrl), script, exercise, nav);
+  const media = data.audioUrl ? listen(data.audioUrl) : null;
+  const film = data.videoUrl || !media ? video(data.videoUrl) : null;
+  main.replaceChildren(...[head, film, media, script, deck(flashcards(data.body)), exercise, nav].filter(Boolean));
 }
 
 /* ----------------------------------------------------------- progress -- */

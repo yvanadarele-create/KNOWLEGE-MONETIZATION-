@@ -23,24 +23,32 @@ export function inline(s) {
  * (each one starts a step), paragraphs separated by blank lines, **bold**,
  * *italic*, "> " quoted lines and "- " lists. Anything else stays text.
  *
- * Four boxes, each opened by a line "::: kind Label" and closed by ":::":
+ * Boxes, each opened by a line "::: kind Label" and closed by ":::":
  *   example, remember, try   a framed box with the label on top
  *   quiz                     a question; then one option per line,
  *                            "- wrong | why" or "+ right | why"
+ *   flip                     a card to turn over: the label is the term on
+ *                            the front, the body its meaning on the back
+ *   picture                  "::: picture file.svg | what it shows", nothing
+ *                            inside: a picture from site/assets/pictures/
  */
 export function renderScript(md) {
   const lines = String(md).replace(/\r\n/g, "\n").split("\n");
   const out = [];
   let plain = [];
   for (let i = 0; i < lines.length; i++) {
-    const open = /^:::\s*(example|remember|try|quiz)\b\s*(.*)$/.exec(lines[i].trim());
+    const open = /^:::\s*(example|remember|try|quiz|flip|picture)\b\s*(.*)$/.exec(lines[i].trim());
     if (!open) { plain.push(lines[i]); continue; }
     const inner = [];
     let j = i + 1;
     while (j < lines.length && lines[j].trim() !== ":::") inner.push(lines[j++]);
     out.push(renderPlain(plain.join("\n")));
     plain = [];
-    out.push(open[1] === "quiz" ? renderQuiz(open[2], inner) : renderBox(open[1], open[2], inner.join("\n")));
+    out.push(
+      open[1] === "quiz" ? renderQuiz(open[2], inner)
+      : open[1] === "flip" ? renderFlip(open[2], inner.join(" "))
+      : open[1] === "picture" ? renderPicture(open[2])
+      : renderBox(open[1], open[2], inner.join("\n")));
     i = j;
   }
   out.push(renderPlain(plain.join("\n")));
@@ -50,6 +58,57 @@ export function renderScript(md) {
 function renderBox(kind, label, body) {
   const head = label ? `<p class="box-label">${inline(label)}</p>` : "";
   return `<aside class="box box-${kind}">${head}${renderPlain(body)}</aside>`;
+}
+
+/** A card the learner turns over. One button, so it works by keyboard and
+ *  the screen reader hears its state; only inline text fits inside. */
+function renderFlip(term, meaning) {
+  return `<button type="button" class="flip" aria-pressed="false">`
+    + `<span class="flip-face flip-front">${inline(term.trim())}</span>`
+    + `<span class="flip-face flip-back">${inline(meaning.trim())}</span></button>`;
+}
+
+/** Only files of this site's picture folder, so a lesson cannot pull in
+ *  anything from elsewhere. A malformed line shows nothing. */
+export function pictureSource(file) {
+  return /^[a-z0-9][a-z0-9._-]*\.(svg|png|webp|jpe?g)$/.test(file) ? `/assets/pictures/${file}` : null;
+}
+
+function renderPicture(label) {
+  const cut = label.indexOf("|");
+  const src = pictureSource((cut < 0 ? label : label.slice(0, cut)).trim());
+  const alt = cut < 0 ? "" : label.slice(cut + 1).trim();
+  if (!src || !alt) return "";
+  return `<figure class="picture"><img src="${src}" alt="${escapeHtml(alt)}" loading="lazy" decoding="async"></figure>`;
+}
+
+/**
+ * The lesson's flashcards: every flip card, then one card per step that has a
+ * "remember" box, the step's heading on the front and what to remember on the
+ * back. Nothing is written for the deck: it reuses what the lesson says.
+ * Returns plain text pairs; the page escapes them.
+ */
+export function flashcards(md) {
+  const cards = [];
+  const remember = [];
+  const lines = String(md).replace(/\r\n/g, "\n").split("\n");
+  let heading = null;
+  for (let i = 0; i < lines.length; i++) {
+    const line = lines[i].trim();
+    const h = /^#{2,4}\s+(.*)$/.exec(line);
+    if (h) { heading = h[1]; continue; }
+    const open = /^:::\s*(flip|remember)\b\s*(.*)$/.exec(line);
+    if (!open) continue;
+    const inner = [];
+    let j = i + 1;
+    while (j < lines.length && lines[j].trim() !== ":::") inner.push(lines[j++].trim());
+    i = j;
+    const text = inner.filter(Boolean).join(" ").replace(/\*\*?/g, "").trim();
+    if (!text) continue;
+    if (open[1] === "flip") cards.push({ front: open[2].trim(), back: text, kind: "term" });
+    else if (heading) remember.push({ front: heading.replace(/\*\*?/g, ""), back: text, kind: "step" });
+  }
+  return [...cards, ...remember];
 }
 
 function renderQuiz(label, lines) {

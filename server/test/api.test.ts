@@ -10,6 +10,7 @@ import { createDb, type Db } from "../src/db/pool.ts";
 import { migrate } from "../src/db/migrate.ts";
 import { silentLogger } from "../src/lib/log.ts";
 import { buildServer } from "../src/server.ts";
+import { createRateLimiter } from "../src/http/rate-limit.ts";
 import { ContentError, importLessons, publishLesson, readLessonDir, type ParsedLesson } from "../src/learn/content.ts";
 import { grantEntitlement, revokeEntitlement } from "../src/learn/admin.ts";
 
@@ -37,6 +38,12 @@ const completeInventory = () => ({
   linkedToVision: true,
 });
 
+const completeVision = () => ({ who: S2, work: S2, problems: S2, skills: S2, day: S2, meOrOthers: true });
+const completeNeeds = () => ({
+  needs: [1, 2, 3].map((i) => ({ need: `besoin ${i}`, who: `personne ${i}`, wall: "place", today: `aujourd'hui ${i}` })),
+  chosen: S2,
+});
+
 if (!URL_) process.stdout.write("# skipped: set TEST_DATABASE_URL to a throwaway database to run the access-rule tests\n");
 const describeDb = URL_ ? describe : describe.skip;
 
@@ -58,7 +65,8 @@ describeDb("access rules, enforced by the database", () => {
       databaseUrl: URL_ as string, port: 0, production: false, cookieSecure: false,
       sessionTtlHours: 1, trustedProxyHops: 0, siteDir: null,
     };
-    server = buildServer(config, db, silentLogger);
+    // Many accounts from one address: more than the real limit allows.
+    server = buildServer(config, db, silentLogger, createRateLimiter({ max: 100, windowMs: 60_000 }));
     await new Promise<void>((r) => server.listen(0, "127.0.0.1", r));
     base = `http://127.0.0.1:${(server.address() as AddressInfo).port}`;
 
@@ -67,6 +75,11 @@ describeDb("access rules, enforced by the database", () => {
     await db.withOwner((tx) => importLessons(tx, [completed(fr("dtc-01")), completed(fr("dtc-02")), fr("dtc-03")]));
     await db.withOwner((tx) => publishLesson(tx, "dtc-01", "fr"));
     await db.withOwner((tx) => publishLesson(tx, "dtc-02", "fr"));
+    // A whole free course, to try the order rule on its own.
+    const en = (id: string) => all.find((l) => l.id === id && l.locale === "en") as ParsedLesson;
+    await db.withOwner((tx) => importLessons(tx, [{ ...en("zf-01"), audioUrl: "/assets/audio/zf-01.en.mp3" }, en("zf-02")]));
+    await db.withOwner((tx) => publishLesson(tx, "zf-01", "en"));
+    await db.withOwner((tx) => publishLesson(tx, "zf-02", "en"));
   });
 
   after(async () => {
@@ -186,6 +199,10 @@ describeDb("access rules, enforced by the database", () => {
       tx.query(`SELECT reason FROM audit_events WHERE action = 'entitlement.grant' AND target_id = $1`, [g.entitlementId]));
     assert.equal(audit.rowCount, 1);
 
+    const stillClosed = await call("/v1/learn/lessons/dtc-02?locale=fr", { cookie: l.cookie });
+    assert.equal(stillClosed.body.data.locked, true, "paying does not skip the exercise of lesson 1");
+    assert.equal(stillClosed.body.data.lockedBy.kind, "order");
+    assert.equal((await call("/v1/learn/lessons/dtc-01/submissions", { cookie: l.cookie, body: { locale: "fr", answers: completeVision() } })).body.data.meetsCriteria, true);
     assert.equal((await call("/v1/learn/lessons/dtc-02?locale=fr", { cookie: l.cookie })).body.data.locked, false);
 
     const partial = await call("/v1/learn/lessons/dtc-02/submissions", { cookie: l.cookie, body: { locale: "fr", answers: { knowledge: ["budget"] } } });
@@ -205,13 +222,39 @@ describeDb("access rules, enforced by the database", () => {
 
     const progress = await call("/v1/learn/progress?locale=fr", { cookie: l.cookie });
     assert.equal(progress.body.data.lessons.find((x: any) => x.id === "dtc-02").completed, true);
-    assert.equal(progress.body.data.completed, 1);
+    assert.equal(progress.body.data.completed, 2);
 
     const history = await call("/v1/learn/lessons/dtc-02/submissions?locale=fr", { cookie: l.cookie });
     assert.deepEqual(history.body.data.submissions.map((s: any) => s.revision), [2, 1], "both revisions are kept");
 
     await db.withOwner((tx) => revokeEntitlement(tx, { email: l.email, revokedBy: "test operator", reason: "test revoke" }));
     assert.equal((await call("/v1/learn/lessons/dtc-02?locale=fr", { cookie: l.cookie })).body.data.locked, true);
+  });
+
+  test("a lesson opens only once the exercise of the lesson before it meets its checks", async () => {
+    const visitor = await call("/v1/learn/lessons/zf-02?locale=en");
+    assert.equal(visitor.body.data.locked, true, "lesson 2 is closed to visitors");
+    assert.equal(visitor.body.data.lockedBy.kind, "order");
+    assert.equal(visitor.body.data.lockedBy.lesson.id, "zf-01");
+    assert.equal(visitor.body.data.lockedBy.signedIn, false);
+    const first = await call("/v1/learn/lessons/zf-01?locale=en");
+    assert.equal(first.body.data.locked, false, "lesson 1 stays open to everyone");
+    assert.equal(first.body.data.audioUrl, "/assets/audio/zf-01.en.mp3");
+
+    const l = await newLearner();
+    const early = await call("/v1/learn/lessons/zf-02/submissions", { cookie: l.cookie, body: { locale: "en", answers: {} } });
+    assert.equal(early.status, 403, "no exercise for a lesson that is not open yet");
+
+    const partial = await call("/v1/learn/lessons/zf-01/submissions", { cookie: l.cookie, body: { locale: "en", answers: { chosen: S2 } } });
+    assert.equal(partial.body.data.meetsCriteria, false);
+    assert.equal((await call("/v1/learn/lessons/zf-02?locale=en", { cookie: l.cookie })).body.data.locked, true, "an unfinished exercise opens nothing");
+
+    const done = await call("/v1/learn/lessons/zf-01/submissions", { cookie: l.cookie, body: { locale: "en", answers: completeNeeds() } });
+    assert.equal(done.body.data.meetsCriteria, true, JSON.stringify(done.body.data.report));
+    const open = await call("/v1/learn/lessons/zf-02?locale=en", { cookie: l.cookie });
+    assert.equal(open.body.data.locked, false);
+    const list = await call("/v1/learn/lessons?locale=en", { cookie: l.cookie });
+    assert.equal(list.body.data.lessons.find((x: any) => x.id === "zf-02").unlocked, true);
   });
 
   test("submitted work cannot be rewritten or deleted by the website's role", async () => {

@@ -29,6 +29,9 @@ export interface ParsedLesson {
   centralQuestion: string;
   objective: string;
   durationLabel: string | null;
+  /** `audio: name.mp3` in the front matter: a spoken summary in
+   *  site/assets/audio/, listed only once the founder has listened to it. */
+  audioUrl: string | null;
   bodyMd: string;
   /** `status: published` in the front matter: the file asks to be live.
    *  Startup publishes it, unless a founder passage is still to write. */
@@ -61,6 +64,11 @@ export function parseLessonFile(file: string, text: string): ParsedLesson {
   if (access !== "free" && access !== "paid") throw new ContentError(`${file}: access must be free or paid`);
   const position = Number.parseInt(need("position"), 10);
   if (!Number.isInteger(position) || position < 1) throw new ContentError(`${file}: bad position`);
+
+  const audio = meta["audio"] ?? "";
+  if (audio && !/^[a-z0-9][a-z0-9._-]*\.(mp3|m4a|ogg)$/u.test(audio)) {
+    throw new ContentError(`${file}: audio must be a file name in site/assets/audio/, like zf-01.en.mp3`);
+  }
 
   const body = src.slice(fm[0].length);
   const titleLine = /^# (.+)$/mu.exec(body)?.[1] ?? "";
@@ -101,6 +109,7 @@ export function parseLessonFile(file: string, text: string): ParsedLesson {
     centralQuestion,
     objective,
     durationLabel: meta["duration_target"] ?? null,
+    audioUrl: audio ? `/assets/audio/${audio}` : null,
     bodyMd: learnerScript(script),
     publish: meta["status"] === "published",
     file,
@@ -182,10 +191,10 @@ export async function importLessons(tx: Queryable, lessons: ParsedLesson[]): Pro
     if (!prev) {
       await tx.query(
         `INSERT INTO lessons (id, locale, series, stage, position, access, product, title,
-                                    central_question, objective, duration_label)
-         VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11)`,
+                                    central_question, objective, duration_label, audio_url)
+         VALUES ($1, $2, $3, $4, $5, $6, $7, $8, $9, $10, $11, $12)`,
         [l.id, l.locale, l.series, l.stage, l.position, l.access, SERIES_PRODUCT, l.title,
-         l.centralQuestion, l.objective, l.durationLabel]);
+         l.centralQuestion, l.objective, l.durationLabel, l.audioUrl]);
       await tx.query(
         `INSERT INTO lesson_contents (lesson_id, locale, version, body_md, assignment)
          VALUES ($1, $2, 1, $3, $4)`, [l.id, l.locale, l.bodyMd, JSON.stringify(assignment)]);
@@ -195,9 +204,9 @@ export async function importLessons(tx: Queryable, lessons: ParsedLesson[]): Pro
 
     await tx.query(
       `UPDATE lessons SET series = $3, stage = $4, position = $5, access = $6, title = $7,
-              central_question = $8, objective = $9, duration_label = $10, updated_at = now()
+              central_question = $8, objective = $9, duration_label = $10, audio_url = $11, updated_at = now()
         WHERE id = $1 AND locale = $2`,
-      [l.id, l.locale, l.series, l.stage, l.position, l.access, l.title, l.centralQuestion, l.objective, l.durationLabel]);
+      [l.id, l.locale, l.series, l.stage, l.position, l.access, l.title, l.centralQuestion, l.objective, l.durationLabel, l.audioUrl]);
 
     const latest = await tx.query<{ body_md: string; assignment: unknown }>(
       `SELECT body_md, assignment FROM lesson_contents

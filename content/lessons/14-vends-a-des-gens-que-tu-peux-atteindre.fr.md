@@ -30,6 +30,10 @@ Résultat : aucun contact, aucune commande. Vraiment rien.
 
 Je pensais que le contenu organique suffirait. Le contenu organique peut marcher. Mais ce n'était pas mon vrai problème.
 
+::: flip Le contenu organique
+Des publications que les gens trouvent sans publicité payée. Ça peut marcher, mais pas quand personne n'est encore là pour les voir.
+:::
+
 ### Ma vraie erreur : le mauvais marché
 Je visais le marché **américain**. Mais je vis en Afrique.
 
@@ -47,6 +51,10 @@ Ma boutique de dropshipping a fait zéro commande. Quel était le problème prin
 :::
 
 ### La portée fait partie du produit
+::: flip La portée
+Ta capacité à vraiment mettre ton produit devant les personnes pour qui il est fait. La portée fait partie du produit.
+:::
+
 Avant de construire, réponds à quatre questions :
 - **Qui** est exactement le client ? Pas « tout le monde ». Un type de personne.
 - **Où** est-il : quelle ville, quelle appli, quel lieu ?

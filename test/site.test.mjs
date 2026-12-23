@@ -1,6 +1,6 @@
 import { test } from "node:test";
 import assert from "node:assert/strict";
-import { cleanAnswers, initialState, renderScript, reportLabel } from "../site/assets/js/lib.js";
+import { cleanAnswers, flashcards, initialState, pictureSource, renderScript, reportLabel } from "../site/assets/js/lib.js";
 
 const vision = {
   title: "x",
@@ -82,4 +82,27 @@ test("boxes and quick questions render, escaped, with the answer kept for after 
   assert.ok(html.includes('<p class="quiz-q">Laquelle ?</p>'));
   assert.ok(html.trim().endsWith("<p>Fin.</p>"));
   assert.ok(!html.includes(":::"));
+});
+
+test("a flip card is one button with both faces, escaped", () => {
+  const html = renderScript("### Step\n::: flip Convenience <b>\nMaking something **easy** to get.\n:::");
+  assert.match(html, /<button type="button" class="flip" aria-pressed="false">/);
+  assert.match(html, /class="flip-face flip-front">Convenience &lt;b&gt;</);
+  assert.match(html, /class="flip-face flip-back">Making something <strong>easy<\/strong> to get\.</);
+});
+
+test("pictures come only from the site's picture folder, and need a description", () => {
+  assert.equal(pictureSource("zf-01-wall.svg"), "/assets/pictures/zf-01-wall.svg");
+  for (const bad of ["../x.svg", "https://evil.test/x.svg", "x.svg?y", "X.SVG", "x.gif"]) assert.equal(pictureSource(bad), null, bad);
+  assert.match(renderScript("::: picture wall.svg | A school gate\n:::"), /<img src="\/assets\/pictures\/wall.svg" alt="A school gate" loading="lazy"/);
+  assert.equal(renderScript("::: picture wall.svg\n:::"), "", "no description, no picture");
+  assert.equal(renderScript('::: picture wall.svg | "><script>\n:::').includes("<script>"), false);
+});
+
+test("the flashcards reuse the lesson: flip cards, then each step's remember box", () => {
+  const md = "### Why they paid\n::: remember Remember\nA business starts with a **need**.\n:::\n::: flip Convenience\nEasy to get.\n:::\n### No box here\nText.";
+  assert.deepEqual(flashcards(md), [
+    { front: "Convenience", back: "Easy to get.", kind: "term" },
+    { front: "Why they paid", back: "A business starts with a need.", kind: "step" },
+  ]);
 });

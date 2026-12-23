@@ -43,6 +43,10 @@ They were paying for **access**. The shop was outside. They were inside. I broug
 
 That is called **convenience**: making something easy to get, at the right place and the right time. People pay for convenience every day.
 
+::: flip Convenience
+Making something easy to get, at the right place and the right time. People pay for it every day.
+:::
+
 ::: example Imagined examples
 - Water sold near a football field, during the match.
 - Phone credit sold at night, when the shops are closed.
@@ -60,6 +64,10 @@ Why did students pay twice the price for my candy?
 
 ### Look at the walls around people
 My classmates had a wall around them: the school gate. Many needs come from a wall like that. Something stops people from getting what they want.
+
+::: flip A wall
+Something that stops people from getting what they want: a place, a time, a skill or a language. A business can bring the thing to the other side.
+:::
 
 A wall can be:
 - **A place**: they can't go there (like my school gate).

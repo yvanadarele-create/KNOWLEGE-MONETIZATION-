@@ -43,6 +43,10 @@ Ils payaient pour l'**accès**. La boutique était dehors. Eux étaient dedans. 
 
 On appelle ça la **commodité** : rendre une chose facile à obtenir, au bon endroit, au bon moment. Les gens paient pour la commodité tous les jours.
 
+::: flip La commodité
+Rendre une chose facile à obtenir, au bon endroit, au bon moment. Les gens paient pour ça tous les jours.
+:::
+
 ::: example Exemples imaginés
 - De l'eau vendue au bord d'un terrain de foot, pendant le match.
 - Du crédit téléphonique vendu la nuit, quand les boutiques sont fermées.
@@ -60,6 +64,10 @@ Pourquoi les élèves payaient-ils mes bonbons deux fois plus cher ?
 
 ### Regarde les murs autour des gens
 Mes camarades avaient un mur autour d'eux : le portail de l'école. Beaucoup de besoins viennent d'un mur comme celui-là. Quelque chose empêche les gens d'obtenir ce qu'ils veulent.
+
+::: flip Un mur
+Ce qui empêche les gens d'obtenir ce qu'ils veulent : un lieu, un moment, une compétence ou une langue. Un business peut apporter la chose de l'autre côté.
+:::
 
 Un mur peut être :
 - **Un lieu** : ils ne peuvent pas y aller (comme le portail de mon école).

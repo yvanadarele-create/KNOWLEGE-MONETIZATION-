@@ -34,6 +34,10 @@ At school, **training** is when the teacher teaches you mathematics or physics.
 Training AI is teaching it. Evaluating AI is measuring how it answers in real cases. Too often, that test is missing, or it is done only by the company's own team, which is slow and hard to scale.
 :::
 
+::: flip Evaluation
+The test: measuring how an AI answers in real cases. Training teaches it; evaluation checks what it learned.
+:::
+
 Harmony Verify provides **independent evaluation of AI answers in healthcare**. At the end, the company receives a report. If the result is good, they can use it with regulators. If it is medium or bad, the report helps them see what to change.
 
 ::: quiz Quick question
@@ -62,10 +66,18 @@ Which problem is the most painful for a customer?
 ### How the business makes money
 Harmony Verify charges **per use**. A customer uses our API key, and at the end of the month, they pay for what they used. Simple to understand, and fair: small users pay little.
 
+::: flip Pay per use
+The customer pays at the end of the month for what they used. Small users pay little.
+:::
+
 ### Use your customers' words
 I did the first sales myself. Here is what I learned: find your future customers where they talk, online, in forums like Reddit, and **use their vocabulary**. Not your words. Theirs.
 
 When your message uses the exact words your customers use for their pain, they feel understood. That is how you find what people call **product-market fit**: the moment real customers want what you built.
+
+::: flip Product-market fit
+The moment real customers want what you built. Using their own words for their pain helps you get there.
+:::
 
 ::: example Imagined example
 A founder writes "AI output evaluation platform". Nobody reacts. On Reddit she reads doctors writing "I can't trust what the chatbot told my patient". She uses that sentence in her message, and people start answering.

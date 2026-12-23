@@ -30,6 +30,10 @@ The result: no leads, no orders. Really nothing.
 
 I thought organic content would be enough. Organic content can work. But that wasn't my real problem.
 
+::: flip Organic content
+Posts people find without paid ads. It can work, but not when nobody is there to see them yet.
+:::
+
 ### My real mistake: the wrong market
 I was targeting the **American** market. But I live in Africa.
 
@@ -47,6 +51,10 @@ My dropshipping store got zero orders. What was the main problem?
 :::
 
 ### Reach is part of the product
+::: flip Reach
+Whether you can really put your product in front of the people it is for. Reach is part of the product.
+:::
+
 Before you build, answer four questions:
 - **Who** exactly is the customer? Not "everyone". One kind of person.
 - **Where** are they: which city, which app, which place?

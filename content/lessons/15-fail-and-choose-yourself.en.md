@@ -39,6 +39,10 @@ Today I am in my second year of civil engineering, and I have been an entreprene
 
 My dream didn't change. **The road changed.**
 
+::: flip A plan that survives failure
+Keep the dream, change the road. A job or a detour can be part of the road.
+:::
+
 ::: example Imagined example
 Ibrahim wants to open a restaurant but has no money. He takes a job as a cook for two years. He learns the trade, saves every month and builds a list of regular customers. The job is not a detour. It is part of the road.
 :::
@@ -63,6 +67,10 @@ In entrepreneurship, there are no feelings that protect you, and no "I am specia
 
 ### Losing many times
 I built five companies before Harmony Verify. I applied to Y Combinator, a well-known startup programme, twice. I was rejected twice.
+
+::: flip Y Combinator
+A well-known startup programme. I applied twice and was rejected twice, and I keep building.
+:::
 
 I am applying a third time. If I get in, it would mean $500,000 of investment, around 300 million francs CFA. It would help me with my biggest problem: being close to my market, in America, and meeting the right people.
 

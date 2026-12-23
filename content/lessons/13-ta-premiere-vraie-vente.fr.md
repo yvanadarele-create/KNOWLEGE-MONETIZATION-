@@ -37,6 +37,10 @@ Ton premier business n'a pas besoin d'être grand. Il doit être **réel** : que
 ### Transforme ton idée en chiffres
 Une idée, c'est une phrase. Un business, ce sont des chiffres. Faisons les chiffres d'une petite offre, étape par étape.
 
+::: flip Le bénéfice par vente
+Le prix, moins ce que te coûte une unité. Tu ne le connais qu'une fois les deux écrits en vrais chiffres.
+:::
+
 ::: example Exemple imaginé
 Kofi veut vendre du jus fait maison à son université.
 - **Produit :** une bouteille de 50 cl de jus de gingembre.
@@ -57,6 +61,10 @@ Kofi vend une bouteille 500 francs. Elle lui coûte 200 francs. Il vend 20 boute
 
 ### La présentation vend aussi
 Mes caramels étaient dans une boîte en forme de cœur. La boîte faisait partie du produit. Elle transformait les caramels en cadeau, pas seulement en sucrerie.
+
+::: flip La présentation
+L'allure de ton produit et la façon dont il est offert. Une boîte en forme de cœur transformait des caramels en cadeau, et ce genre de détail permet de demander un meilleur prix.
+:::
 
 Pense à l'apparence de ton produit, à la façon de le donner, et à ce que les gens ressentent en le recevant. Les petits détails peuvent te permettre de vendre à un meilleur prix.
 

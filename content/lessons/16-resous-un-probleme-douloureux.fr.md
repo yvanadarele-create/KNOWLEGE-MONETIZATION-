@@ -34,6 +34,10 @@ L'**évaluation**, c'est l'examen : peux-tu utiliser ce que tu as appris pour r�
 Entraîner une IA, c'est lui apprendre. Évaluer une IA, c'est mesurer comment elle répond dans des cas réels. Trop souvent, cet examen manque, ou il est fait seulement par l'équipe de l'entreprise elle-même, ce qui est lent et difficile à faire grandir.
 :::
 
+::: flip L'évaluation
+Le test : mesurer comment une IA répond dans des cas réels. L'entraînement lui apprend ; l'évaluation vérifie ce qu'elle a appris.
+:::
+
 Harmony Verify propose une **évaluation indépendante des réponses de l'IA en santé**. À la fin, l'entreprise reçoit un rapport. Si le résultat est bon, elle peut l'utiliser auprès des autorités de régulation. S'il est moyen ou mauvais, le rapport l'aide à voir ce qu'il faut changer.
 
 ::: quiz Petite question
@@ -62,10 +66,18 @@ Quel problème est le plus douloureux pour un client ?
 ### Comment le business gagne de l'argent
 Harmony Verify facture **à l'usage**. Un client utilise notre clé d'API, et à la fin du mois, il paie ce qu'il a utilisé. Simple à comprendre, et juste : les petits utilisateurs paient peu.
 
+::: flip Le paiement à l'usage
+Le client paie à la fin du mois ce qu'il a utilisé. Les petits utilisateurs paient peu.
+:::
+
 ### Utilise les mots de tes clients
 J'ai fait les premières ventes moi-même. Voici ce que j'ai appris : trouve tes futurs clients là où ils parlent, en ligne, sur des forums comme Reddit, et **utilise leur vocabulaire**. Pas tes mots. Les leurs.
 
 Quand ton message reprend les mots exacts que tes clients utilisent pour leur douleur, ils se sentent compris. C'est comme ça que tu trouves ce qu'on appelle l'**adéquation produit-marché** : le moment où de vrais clients veulent ce que tu as construit.
+
+::: flip L'adéquation produit-marché
+Le moment où de vrais clients veulent ce que tu as construit. Reprendre leurs propres mots pour leur douleur t'aide à y arriver.
+:::
 
 ::: example Exemple imaginé
 Une fondatrice écrit « plateforme d'évaluation des sorties d'IA ». Personne ne réagit. Sur Reddit, elle lit des médecins qui écrivent « je ne peux pas faire confiance à ce que le chatbot a dit à mon patient ». Elle reprend cette phrase dans son message, et les gens commencent à répondre.

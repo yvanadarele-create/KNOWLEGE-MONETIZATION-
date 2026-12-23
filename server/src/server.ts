@@ -10,11 +10,14 @@ import { Router, readJsonBody, type Method, type RequestContext } from "./http/r
 import { authenticate, registerRoutes } from "./http/routes.ts";
 import { createStaticHandler } from "./http/static.ts";
 
-export function buildServer(config: Config, db: Db, log: Logger): Server {
+// Ten account attempts a minute per address: enough for a person who
+// mistypes, a wall for anyone guessing passwords. Tests that create many
+// accounts pass their own.
+export function buildServer(
+  config: Config, db: Db, log: Logger,
+  limiter = createRateLimiter({ max: 10, windowMs: 60_000 }),
+): Server {
   const router = new Router();
-  // Ten account attempts a minute per address: enough for a person who
-  // mistypes, a wall for anyone guessing passwords.
-  const limiter = createRateLimiter({ max: 10, windowMs: 60_000 });
   registerRoutes(router, { config, db, log, limiter });
   const site = config.siteDir ? createStaticHandler(config.siteDir) : null;
 

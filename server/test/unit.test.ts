@@ -162,6 +162,16 @@ describe("assignment checks", () => {
 });
 
 
+describe("audio summaries", () => {
+  const head = (audio: string) => `---\nid: zf-01\nseries: "S"\nstage: s\nposition: 1\nlocale: en\naccess: free\n${audio}---\n\n# Lesson 1 — T\n\n**Central question:** Q?\n\n**Learning objective:** O.\n\n## Simple lesson\n### Step\nText.\n`;
+  test("a lesson names its audio file in site/assets/audio/, or none", () => {
+    assert.equal(parseLessonFile("a.md", head("audio: zf-01.en.mp3\n")).audioUrl, "/assets/audio/zf-01.en.mp3");
+    assert.equal(parseLessonFile("a.md", head("")).audioUrl, null);
+    assert.throws(() => parseLessonFile("a.md", head("audio: https://evil.test/a.mp3\n")), ContentError);
+    assert.throws(() => parseLessonFile("a.md", head("audio: ../a.mp3\n")), ContentError);
+  });
+});
+
 describe("simple lessons", () => {
   test("every lesson shows its simple, step-by-step version, with the founder's stories still to write", async () => {
     const lessons = (await readLessonDir(fileURLToPath(new URL("../../content/lessons", import.meta.url)))).filter((l) => l.id.startsWith("dtc-"));

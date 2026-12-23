@@ -323,3 +323,40 @@ input:focus-visible, textarea:focus-visible { outline: 3px solid var(--indigo); 
 .syllabus p { margin-bottom: 0.25rem; }
 .syllabus-n { font-size: var(--step--1); color: #4a4f66; }
 .tag { display: inline-block; margin-left: 0.4rem; padding: 0 0.45rem; border-radius: 99px; background: var(--wash); color: var(--indigo); font-weight: 600; }
+
+/* --- the course player: step cards, flip cards, pictures, audio, deck ------ */
+
+/* One step at a time reads as a card. On one page, they go back to text. */
+.stepper .prose:not(.all) .step:not([hidden]) {
+  background: #fff; border: 1px solid var(--mist); border-radius: 10px;
+  padding: 0.25rem 1.25rem 1.25rem; min-height: 16rem;
+}
+.step h3 { font-size: var(--step-1); }
+
+.picture { margin: 1rem 0; }
+.picture img { display: block; width: 100%; height: auto; max-height: 18rem; object-fit: contain; border-radius: 6px; background: var(--wash); }
+
+/* A flip card: one button, two faces in the same place. */
+.flip {
+  display: grid; width: 100%; margin: 1rem 0; padding: 0; border: 0; background: none;
+  font: inherit; color: inherit; text-align: left; cursor: pointer; perspective: 60rem;
+}
+.flip-face {
+  grid-area: 1 / 1; display: flex; align-items: center; min-height: 7rem; padding: 1.25rem;
+  border-radius: 10px; backface-visibility: hidden; transition: transform 0.45s ease;
+}
+.flip-front { flex-direction: column; align-items: flex-start; justify-content: center; gap: 0.5rem; background: var(--indigo); color: #fff; font: 500 var(--step-1) / 1.3 var(--display); }
+.flip-hint { font: 400 var(--step--1) / 1.4 var(--text); opacity: 0.85; }
+.flip-back { background: var(--wash); color: var(--ink); border: 1px solid var(--mist); transform: rotateY(180deg); }
+.flip[aria-pressed="true"] .flip-front { transform: rotateY(-180deg); }
+.flip[aria-pressed="true"] .flip-back { transform: rotateY(0deg); }
+.flip:focus-visible { outline: 3px solid var(--kola); outline-offset: 3px; border-radius: 12px; }
+
+.listen, .deck { max-width: var(--measure); margin: 2.5rem 0; }
+.listen audio { width: 100%; }
+.deck [hidden] { display: none !important; }
+.deck-card .flip-face { min-height: 10rem; }
+
+@media (prefers-reduced-motion: reduce) {
+  .flip-face { transition: none; }
+}

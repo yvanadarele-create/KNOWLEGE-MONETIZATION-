@@ -64,6 +64,10 @@ Voici une chose que j'ai apprise dans le livre *La psychologie de l'argent*, de 
 
 **Plus la réussite de quelqu'un est grande, plus elle est difficile à copier.** Sa réussite vient de son époque, de son pays, de sa chance et de son identité. Tu n'as pas les mêmes.
 
+::: flip Copier la réussite de quelqu'un
+Plus elle est grande, plus elle est difficile à copier : elle vient de son époque, de son pays, de sa chance et de son identité. Prends sa façon de penser, pas sa vie.
+:::
+
 Alors étudie le chemin des gens. Prends leur façon de penser. Mais n'essaie pas de devenir eux.
 
 ::: example Exemple imaginé
@@ -83,6 +87,10 @@ Que dois-tu prendre chez une personne qui a réussi et que tu admires ?
 J'ai appris avec ChatGPT quand c'était nouveau. Aujourd'hui, je construis avec l'IA tous les jours.
 
 Essaie les outils d'IA dans ta vie de tous les jours : pour apprendre, écrire, construire. Si tu veux créer des logiciels, essaie des outils comme Claude Code ou Codex. L'IA ne sert pas qu'à tricher à l'école. Elle peut être ta professeure et ton assistante.
+
+::: flip L'IA au quotidien
+Pas seulement un moyen de tricher à l'école : elle peut être ton professeur et ton assistant, pour apprendre, écrire et construire.
+:::
 
 ### À toi
 ::: try Ton exercice

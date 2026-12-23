@@ -29,6 +29,14 @@ In the simple lesson:
 - each `### Heading` starts a new step;
 - `::: example Label`, `::: remember Label` and `::: try Label` open a box, and `:::` closes it;
 - `::: quiz Label` opens a quick question: the question on the first line, then one answer per line, `- wrong answer | why` or `+ right answer | why`. The reason shows once the learner picks an answer.
+- `::: flip Term` opens a card the learner turns over: the term on the front, and the lines inside, its meaning, on the back;
+- `::: picture file.svg | what it shows`, closed by `:::`, shows a picture from `site/assets/pictures/`. The description after `|` is required: it is what a screen reader says.
+
+After the steps, each lesson has a deck of flashcards to review. It is made from the lesson itself: every flip card, then every step that has a `remember` box (the step's heading on the front, what to remember on the back).
+
+A spoken summary can go at the top of a lesson: put the file in `site/assets/audio/` and add `audio: file-name.mp3` to the lesson's front matter. Add that line only after Yvana has listened to the file: the page tells learners she has.
+
+Lessons open in order. The first lesson of a course is open to everyone. Each next one opens once the learner's exercise for every earlier lesson of that course meets its checks. The database enforces this, like paid access, so the page cannot skip it.
 
 Every example made up for teaching says so ("Exemple imaginé", "Imagined example"). The places kept for Yvana's own stories stay in the simple lesson too, so a lesson cannot be published until they are written: the import refuses a simple lesson that leaves one out.
 
