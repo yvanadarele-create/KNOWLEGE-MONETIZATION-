@@ -17,7 +17,16 @@ import { fileURLToPath } from "node:url";
 import { readLessonDir, type ParsedLesson } from "../server/src/learn/content.ts";
 
 type Locale = "en" | "fr";
-type Course = { series: string; published: boolean; slug: Record<Locale, string> };
+type Course = {
+  series: string;
+  published: boolean;
+  slug: Record<Locale, string>;
+  /** What this course is about. Without them, the first course's wording. */
+  description?: Record<Locale, string>;
+  lead?: Record<Locale, string>;
+};
+const descOf = (c: Course, l: Locale) => c.description?.[l] ?? T[l].courseDesc;
+const leadOf = (c: Course, l: Locale) => c.lead?.[l] ?? T[l].courseLead;
 type Config = {
   siteUrl: string;
   brand: string;
@@ -226,7 +235,7 @@ function pages(cfg: Config, lessons: ParsedLesson[]): Page[] {
         const name = ls[0]?.series ?? c.series;
         return `      <article class="card">
         <h3><a href="${paths.course(l, c)}">${esc(name)}</a></h3>
-        <p>${esc(t.courseLead)}</p>
+        <p>${esc(leadOf(c, l))}</p>
         <p class="hint">${esc(t.lessonsCount(ls.length))}</p>
         <p><a class="primary" href="${paths.course(l, c)}">${esc(t.seeCourse)}</a></p>
       </article>`;
@@ -290,7 +299,7 @@ ${cards}`,
         graph.push({
           "@type": "Course",
           name,
-          description: t.courseDesc,
+          description: descOf(c, l),
           inLanguage: l,
           url: cfg.siteUrl + paths.course(l, c),
           provider: { "@type": "Organization", name: cfg.brand, url: `${cfg.siteUrl}/` },
@@ -301,12 +310,12 @@ ${cards}`,
         locale: l,
         alternate: paths.course(o, c),
         title: t.courseTitle(name, cfg.brand),
-        description: t.courseDesc,
+        description: descOf(c, l),
         index: true,
         graph,
         body: `${b.html}
     <h1>${esc(name)}</h1>
-    <p class="lead">${esc(t.courseLead)}</p>
+    <p class="lead">${esc(leadOf(c, l))}</p>
 ${c.published ? "" : `    <p class="notice">${esc(t.preparing)}</p>\n`}    <h2>${esc(t.learnTitle)}</h2>
     <ol class="syllabus">
 ${ls

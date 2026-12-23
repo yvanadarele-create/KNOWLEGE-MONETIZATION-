@@ -30,6 +30,9 @@ export interface ParsedLesson {
   objective: string;
   durationLabel: string | null;
   bodyMd: string;
+  /** `status: published` in the front matter: the file asks to be live.
+   *  Startup publishes it, unless a founder passage is still to write. */
+  publish: boolean;
   file: string;
 }
 
@@ -99,6 +102,7 @@ export function parseLessonFile(file: string, text: string): ParsedLesson {
     objective,
     durationLabel: meta["duration_target"] ?? null,
     bodyMd: learnerScript(script),
+    publish: meta["status"] === "published",
     file,
   };
 }
@@ -232,4 +236,31 @@ export async function publishLesson(tx: Queryable, id: string, locale: Locale): 
   await tx.query(
     `UPDATE lessons SET status = 'published', published_at = coalesce(published_at, now()), updated_at = now()
       WHERE id = $1 AND locale = $2`, [id, locale]);
+}
+
+/**
+ * What the server does at startup: the lesson files are the source of truth.
+ * Every file is imported (a change becomes a new version, an unchanged lesson
+ * stays as it is), and a file marked `status: published` is published, so
+ * putting a lesson live is a reviewed commit rather than a command someone has
+ * to run against the production database. Nothing is ever unpublished here: a
+ * lesson taken back to draft in its file stays live until someone decides so.
+ * A file that still holds a founder passage is imported and left in draft.
+ */
+export async function syncLessons(
+  db: { withOwner<T>(fn: (tx: Queryable) => Promise<T>): Promise<T> },
+  dir: string,
+): Promise<{ imported: number; published: string[]; held: string[] }> {
+  const lessons = await readLessonDir(dir);
+  await db.withOwner((tx) => importLessons(tx, lessons));
+  const published: string[] = [];
+  const held: string[] = [];
+  for (const l of lessons) {
+    if (!l.publish) continue;
+    const key = `${l.id}/${l.locale}`;
+    if (FOUNDER_MARKER.test(l.bodyMd)) { held.push(key); continue; }
+    await db.withOwner((tx) => publishLesson(tx, l.id, l.locale));
+    published.push(key);
+  }
+  return { imported: lessons.length, published, held };
 }

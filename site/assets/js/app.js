@@ -72,6 +72,20 @@ async function signOut() {
 
 /* --------------------------------------------------------------- home -- */
 
+/** One list per course, in the order the lessons arrive (grouped by course). */
+function coursePaths(lessons) {
+  const groups = new Map();
+  for (const l of lessons) {
+    const key = l.series ?? "";
+    if (!groups.has(key)) groups.set(key, []);
+    groups.get(key).push(l);
+  }
+  if (groups.size === 1) return pathList(lessons);
+  const wrap = el("div", { class: "courses" });
+  for (const [series, ls] of groups) wrap.append(el("h3", { class: "course-title" }, series), pathList(ls));
+  return wrap;
+}
+
 function pathList(lessons) {
   const ol = el("ol", { class: "path" });
   for (const l of lessons) {
@@ -114,7 +128,7 @@ async function home() {
   const path = el("section", { class: "path-section", "aria-labelledby": "path-title" },
     el("h2", { id: "path-title" }, t("pathTitle")),
     el("p", {}, t("pathIntro")),
-    lessons.length ? pathList(lessons) : el("p", { class: "notice" }, t("pathEmpty")),
+    lessons.length ? coursePaths(lessons) : el("p", { class: "notice" }, t("pathEmpty")),
   );
 
   const honest = el("section", { class: "honest", "aria-labelledby": "honest-title" },
@@ -125,7 +139,7 @@ async function home() {
   const access = el("section", { class: "access", "aria-labelledby": "access-title" },
     el("h2", { id: "access-title" }, t("accessTitle")),
     el("p", {}, t("accessFree")),
-    el("p", {}, t("accessPaid")),
+    lessons.some((l) => l.access === "paid") ? el("p", {}, t("accessPaid")) : null,
     CONTACT ? el("p", {}, el("a", { href: CONTACT, rel: "noopener" }, t("accessContact"))) : null,
   );
 
@@ -236,7 +250,8 @@ async function lesson(id) {
     return;
   }
   setTitle(data.title);
-  const all = catalogue.lessons;
+  // Counted and chained within this lesson's own course.
+  const all = catalogue.lessons.filter((l) => l.series === data.series);
   const index = all.findIndex((l) => l.id === id);
   const nextLesson = all[index + 1];
 
@@ -310,7 +325,7 @@ async function progress() {
   main.replaceChildren(
     el("h1", {}, t("progressTitle")),
     el("p", { class: "lead" }, done ? t("progressCount", done, lessons.length) : t("progressNone")),
-    lessons.length ? pathList(lessons) : el("p", { class: "notice" }, t("pathEmpty")),
+    lessons.length ? coursePaths(lessons) : el("p", { class: "notice" }, t("pathEmpty")),
   );
 }
 

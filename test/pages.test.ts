@@ -45,7 +45,11 @@ test("structured data parses, names the founder, and claims no course, rating or
     const types = data["@graph"].map((n: { "@type": string }) => n["@type"]);
     if (path === "/index.html" || path === "/fr/index.html") assert.deepEqual(types, ["Organization", "Person", "WebSite"]);
     else assert.ok(types.includes("BreadcrumbList"), `${path}: breadcrumbs`);
-    for (const c of config.courses) if (!c.published) assert.ok(!types.includes("Course"), `${path}: no Course while unpublished`);
+    // A course is described as one only on its own page, and only once it can be taken.
+    for (const c of config.courses) {
+      const own = path.includes(`/${c.slug.en}/`) || path.includes(`/${c.slug.fr}/`);
+      if (own && !c.published) assert.ok(!types.includes("Course"), `${path}: no Course while unpublished`);
+    }
     assert.ok(!/aggregateRating|review|accredit|hasCredential/i.test(block), `${path}: no ratings or credentials`);
   }
   assert.ok(files.get("/index.html")!.includes(config.founder));

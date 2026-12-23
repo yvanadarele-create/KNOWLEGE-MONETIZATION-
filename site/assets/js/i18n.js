@@ -8,7 +8,7 @@
 
 const STRINGS = {
   fr: {
-    seriesTitle: "De la direction à la création",
+    seriesTitle: "Les leçons",
     skip: "Aller au contenu",
     navLessons: "Les leçons",
     navProgress: "Ma progression",
@@ -18,14 +18,14 @@ const STRINGS = {
     langSwitch: "English",
     langSwitchLabel: "Read in English",
 
-    heroQuestion: "Qui veux-tu devenir ?",
+    heroQuestion: "Apprends à construire, une leçon courte à la fois.",
     heroLead:
-      "Six leçons courtes pour passer d'une direction personnelle à un premier projet testé dans la vraie vie. Chaque leçon se termine par un exercice écrit que tu fais pour toi.",
-    heroStart: "Commencer la leçon 1, gratuite",
+      "Des leçons courtes, en mots simples, avec des exemples de tous les jours et des petites questions. Chaque leçon se termine par un exercice écrit que tu fais pour toi.",
+    heroStart: "Commencer la première leçon",
     heroContinue: "Reprendre où j'en étais",
 
     pathTitle: "Le parcours",
-    pathIntro: "Les leçons se suivent : chacune s'appuie sur ce que tu as écrit dans la précédente.",
+    pathIntro: "Dans chaque cours, les leçons se suivent : chacune s'appuie sur ce que tu as écrit dans la précédente.",
     pathEmpty:
       "Aucune leçon n'est encore publiée. Elles le seront dès que les scripts et les vidéos seront prêts.",
     free: "Gratuite",
@@ -42,9 +42,9 @@ const STRINGS = {
     ],
 
     accessTitle: "Accès",
-    accessFree: "La leçon 1 et son exercice sont gratuits, avec ou sans compte. Un compte garde tes réponses.",
+    accessFree: "Les leçons marquées « gratuite » s'ouvrent avec ou sans compte. Un compte garde tes réponses.",
     accessPaid:
-      "Les leçons 2 à 6 forment le programme complet. Il n'est pas encore en vente en ligne : l'accès est ouvert à la main, personne par personne.",
+      "Les autres leçons forment un programme complet. Il n'est pas encore en vente en ligne : l'accès est ouvert à la main, personne par personne.",
     accessContact: "Écrire à Yvana pour rejoindre le programme",
 
     signUpTitle: "Créer ton compte",
@@ -117,7 +117,7 @@ const STRINGS = {
   },
 
   en: {
-    seriesTitle: "From Direction to Creation",
+    seriesTitle: "Lessons",
     skip: "Skip to content",
     navLessons: "Lessons",
     navProgress: "My progress",
@@ -127,14 +127,14 @@ const STRINGS = {
     langSwitch: "Français",
     langSwitchLabel: "Lire en français",
 
-    heroQuestion: "Who do you want to become?",
+    heroQuestion: "Learn to build, one short lesson at a time.",
     heroLead:
-      "Six short lessons that take you from a personal direction to a first project tested in real life. Each lesson ends with a written exercise you do for yourself.",
-    heroStart: "Start lesson 1, free",
+      "Short lessons in simple words, with everyday examples and quick questions. Each lesson ends with a written exercise you do for yourself.",
+    heroStart: "Start the first lesson",
     heroContinue: "Continue where I left off",
 
     pathTitle: "The path",
-    pathIntro: "The lessons build on each other: each one uses what you wrote in the one before.",
+    pathIntro: "In each course, the lessons build on each other: each one uses what you wrote in the one before.",
     pathEmpty: "No lesson is published yet. They will be once the scripts and videos are ready.",
     free: "Free",
     paid: "Full programme",
@@ -150,9 +150,9 @@ const STRINGS = {
     ],
 
     accessTitle: "Access",
-    accessFree: "Lesson 1 and its exercise are free, with or without an account. An account keeps your answers.",
+    accessFree: "Lessons marked free open with or without an account. An account keeps your answers.",
     accessPaid:
-      "Lessons 2 to 6 make up the full programme. It is not on sale online yet: access is opened by hand, one person at a time.",
+      "The other lessons make up a full programme. It is not on sale online yet: access is opened by hand, one person at a time.",
     accessContact: "Write to Yvana to join the programme",
 
     signUpTitle: "Create your account",

@@ -29,7 +29,7 @@ const completeInventory = () => ({
 
 describe("lesson content import", () => {
   test("all twelve production documents parse into lessons with an assignment", async () => {
-    const lessons = await readLessonDir(LESSON_DIR);
+    const lessons = (await readLessonDir(LESSON_DIR)).filter((l) => l.id.startsWith("dtc-"));
     assert.equal(lessons.length, 12);
     for (const l of lessons) {
       assert.ok(ASSIGNMENTS[l.id], `${l.file} has no assignment`);
@@ -47,8 +47,27 @@ describe("lesson content import", () => {
     // This is the state today: every script reserves a place for a real
     // story of the founder's and invents none. When she fills one in, its
     // marker disappears and that lesson becomes publishable.
-    const lessons = await readLessonDir(LESSON_DIR);
+    const lessons = (await readLessonDir(LESSON_DIR)).filter((l) => l.id.startsWith("dtc-"));
     for (const l of lessons) assert.ok(FOUNDER_MARKER.test(l.bodyMd), `${l.file}: marker expected`);
+    for (const l of lessons) assert.equal(l.publish, false, `${l.file}: a lesson with a passage still to write is not marked published`);
+  });
+
+  test("From Zero to Founder: twelve lessons from the founder's own story, ready to publish", async () => {
+    const lessons = (await readLessonDir(LESSON_DIR)).filter((l) => l.id.startsWith("zf-"));
+    assert.equal(lessons.length, 12);
+    for (const l of lessons) {
+      assert.ok(ASSIGNMENTS[l.id], `${l.file} has no assignment`);
+      assert.ok(!FOUNDER_MARKER.test(l.bodyMd), `${l.file}: no passage left to write`);
+      assert.equal(l.publish, true, `${l.file} is marked published`);
+      assert.match(l.bodyMd, /^::: quiz /mu, `${l.file} has a quick question`);
+      assert.match(l.bodyMd, /^::: try /mu, `${l.file} points to the exercise`);
+      // Her experiences are told as hers; anything else is labelled imagined.
+      assert.match(l.bodyMd, /^::: example (My real story|Mon histoire vraie|My comparison|Ma comparaison)/mu, `${l.file} tells a real moment`);
+    }
+    // Each lesson exists in both languages.
+    for (const id of new Set(lessons.map((l) => l.id))) {
+      assert.deepEqual(lessons.filter((l) => l.id === id).map((l) => l.locale).sort(), ["en", "fr"], id);
+    }
   });
 
   test("the learner's script drops delivery cues and timings and keeps the words", () => {
@@ -145,7 +164,7 @@ describe("assignment checks", () => {
 
 describe("simple lessons", () => {
   test("every lesson shows its simple, step-by-step version, with the founder's stories still to write", async () => {
-    const lessons = await readLessonDir(fileURLToPath(new URL("../../content/lessons", import.meta.url)));
+    const lessons = (await readLessonDir(fileURLToPath(new URL("../../content/lessons", import.meta.url)))).filter((l) => l.id.startsWith("dtc-"));
     assert.equal(lessons.length, 12);
     for (const l of lessons) {
       assert.match(l.bodyMd, /^### /u, `${l.file} starts with a step`);

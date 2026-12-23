@@ -86,14 +86,14 @@ function requirePerson(ctx: RequestContext): Person {
 }
 
 type LessonRow = {
-  id: string; locale: Locale; position: number; stage: string; access: "free" | "paid";
+  id: string; locale: Locale; series: string; position: number; stage: string; access: "free" | "paid";
   title: string; central_question: string; objective: string; duration_label: string | null;
   video_url: string | null; current_version: number;
 };
-const LESSON_COLUMNS = `id, locale, position, stage, access, title, central_question, objective,
+const LESSON_COLUMNS = `id, locale, series, position, stage, access, title, central_question, objective,
                         duration_label, video_url, current_version`;
 const lessonSummary = (l: LessonRow) => ({
-  id: l.id, locale: l.locale, position: l.position, stage: l.stage, access: l.access, title: l.title,
+  id: l.id, locale: l.locale, series: l.series, position: l.position, stage: l.stage, access: l.access, title: l.title,
   centralQuestion: l.central_question, objective: l.objective, duration: l.duration_label,
   videoAvailable: l.video_url !== null,
 });
@@ -189,7 +189,7 @@ export function registerRoutes(router: Router, deps: Deps): void {
     const person = personOf(ctx);
     const lessons = await reader(ctx, async (tx) => {
       const { rows } = await tx.query<LessonRow>(
-        `SELECT ${LESSON_COLUMNS} FROM lessons WHERE locale = $1 AND status = 'published' ORDER BY position`, [locale]);
+        `SELECT ${LESSON_COLUMNS} FROM lessons WHERE locale = $1 AND status = 'published' ORDER BY id`, [locale]);
       const readable = await readableLessons(tx, locale);
       const done = person ? await completedLessons(tx, locale) : new Set<string>();
       return rows.map((l) => ({ ...lessonSummary(l), unlocked: readable.has(l.id), completed: done.has(l.id) }));

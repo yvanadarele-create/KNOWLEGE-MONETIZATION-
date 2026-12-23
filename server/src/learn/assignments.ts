@@ -218,6 +218,98 @@ export const ASSIGNMENTS: Record<string, Assignment> = {
       { key: "decisionWhy", kind: "text", minSentences: 1, label: t("Pourquoi cette décision", "Why this decision") },
     ],
   },
+  /* "From Zero to Founder": the founder's own story, one exercise per lesson. */
+
+  "zf-01": {
+    lessonId: "zf-01",
+    title: t("Trois besoins autour de toi", "Three needs around you"),
+    fields: [
+      {
+        key: "needs", kind: "records", minItems: 3, label: t("Besoins observés", "Needs you observed"),
+        fields: [
+          { key: "need", kind: "text", label: t("Le besoin, en une phrase", "The need, in one sentence") },
+          { key: "who", kind: "text", label: t("Qui l'a", "Who has it") },
+          {
+            key: "wall", kind: "choice", label: t("Le mur", "The wall"),
+            options: [
+              { value: "place", label: t("Un lieu", "A place") },
+              { value: "time", label: t("Un moment", "A time") },
+              { value: "skill", label: t("Une compétence", "A skill") },
+              { value: "language", label: t("Une langue", "A language") },
+              { value: "other", label: t("Autre", "Other") },
+            ],
+          },
+          { key: "today", kind: "text", label: t("Ce que les gens font aujourd'hui", "What people do today") },
+        ],
+      },
+      { key: "chosen", kind: "text", minSentences: 2, label: t("Le besoin que tu choisis, et pourquoi", "The need you choose, and why") },
+    ],
+  },
+
+  "zf-02": {
+    lessonId: "zf-02",
+    title: t("Apprendre, puis agir", "Learn, then act"),
+    fields: [
+      { key: "person", kind: "text", minSentences: 1, label: t("La personne que tu étudies, et pourquoi", "The person you study, and why") },
+      { key: "take", kind: "list", minItems: 2, label: t("Ce que tu prends dans sa façon de penser", "What you take from their way of thinking") },
+      { key: "notCopy", kind: "text", minSentences: 1, label: t("Ce que tu ne copieras pas, et pourquoi", "What you will not copy, and why") },
+      { key: "balance", kind: "text", mustContainNumber: true, label: t("Heures par semaine : à apprendre, et à agir", "Hours a week: learning, and acting") },
+      { key: "action", kind: "text", minSentences: 1, label: t("Ton action cette semaine : quoi, avec qui ou où, quand", "Your action this week: what, with whom or where, when") },
+    ],
+  },
+
+  "zf-03": {
+    lessonId: "zf-03",
+    title: t("Ta première offre, en chiffres", "Your first offer, in numbers"),
+    fields: [
+      { key: "product", kind: "text", label: t("Le produit", "The product") },
+      { key: "price", kind: "text", mustContainNumber: true, label: t("Le prix", "The price") },
+      { key: "cost", kind: "text", mustContainNumber: true, label: t("Le coût par unité", "The cost per unit") },
+      { key: "profit", kind: "text", mustContainNumber: true, label: t("Le bénéfice par unité", "The profit per unit") },
+      { key: "goal", kind: "text", mustContainNumber: true, label: t("Combien tu veux en vendre, et pour quand", "How many you want to sell, and by when") },
+      { key: "where", kind: "text", label: t("Où tu vas le vendre", "Where you will sell it") },
+      { key: "special", kind: "text", label: t("Le détail qui le rend spécial", "The detail that makes it special") },
+    ],
+  },
+
+  "zf-04": {
+    lessonId: "zf-04",
+    title: t("Peux-tu les atteindre ?", "Can you reach them?"),
+    fields: [
+      { key: "who", kind: "text", minSentences: 1, label: t("Qui est le client, précisément", "Who the customer is, precisely") },
+      { key: "where", kind: "text", label: t("Où il se trouve (ville, appli, lieu)", "Where they are (city, app, place)") },
+      { key: "language", kind: "text", label: t("La langue qu'il utilise pour parler de son problème", "The language they use to talk about their problem") },
+      { key: "how", kind: "text", minSentences: 1, label: t("Comment il entendra parler de toi", "How they will hear about you") },
+      { key: "reach", kind: "list", minItems: 10, label: t("Dix personnes ou lieux réels à atteindre cette semaine", "Ten real people or places to reach this week") },
+      { key: "ads", kind: "text", label: t("As-tu besoin d'un budget publicitaire ? Combien ?", "Do you need an ads budget? How much?") },
+    ],
+  },
+
+  "zf-05": {
+    lessonId: "zf-05",
+    title: t("Ta route après un échec", "Your road after a failure"),
+    fields: [
+      { key: "failure", kind: "text", minSentences: 2, label: t("Un échec, et ce qu'il t'a appris", "A failure, and what it taught you") },
+      { key: "goal", kind: "text", minSentences: 1, label: t("Ton objectif à long terme", "Your long-term goal") },
+      { key: "roads", kind: "list", minItems: 2, label: t("Deux routes différentes pour l'atteindre", "Two different roads to reach it") },
+      { key: "support", kind: "list", minItems: 2, label: t("Deux personnes ou lieux vers qui te tourner", "Two people or places to turn to") },
+      { key: "askForHelp", kind: "confirm", label: t("Si je souffre longtemps, je parlerai à quelqu'un de confiance ou à un professionnel de santé", "If I struggle for a long time, I will talk to someone I trust or a health professional") },
+    ],
+  },
+
+  "zf-06": {
+    lessonId: "zf-06",
+    title: t("Ton problème douloureux", "Your painful problem"),
+    fields: [
+      { key: "who", kind: "text", minSentences: 1, label: t("Qui souffre du problème", "Who suffers from the problem") },
+      { key: "cost", kind: "text", minSentences: 1, label: t("Ce que ça lui coûte quand personne ne le résout", "What it costs them when nobody solves it") },
+      { key: "whyNow", kind: "text", minSentences: 1, label: t("Pourquoi c'est important maintenant", "Why it matters now") },
+      { key: "words", kind: "list", minItems: 3, label: t("Mots ou phrases que tes clients utilisent vraiment", "Words or phrases your customers really use") },
+      { key: "firstVersion", kind: "text", minSentences: 2, label: t("La première version la plus simple d'une solution", "The simplest first version of a solution") },
+      { key: "pricing", kind: "text", label: t("Comment tu la ferais payer", "How you would charge for it") },
+    ],
+  },
+
 };
 
 /* ------------------------------------------------------------- limits -- */

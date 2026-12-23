@@ -10,7 +10,26 @@
     {
       "series": "dtc",
       "published": false,
-      "slug": { "en": "from-direction-to-creation", "fr": "de-la-direction-a-la-creation" }
+      "slug": {
+        "en": "from-direction-to-creation",
+        "fr": "de-la-direction-a-la-creation"
+      }
+    },
+    {
+      "series": "zf",
+      "published": true,
+      "slug": {
+        "en": "from-zero-to-founder",
+        "fr": "de-zero-a-entrepreneur"
+      },
+      "description": {
+        "en": "Six short lessons from Yvana's real journey: selling candy at school, a first caramel business, a dropshipping store with zero orders, failure and depression, and why she built Harmony Verify.",
+        "fr": "Six leçons courtes tirées du vrai parcours d'Yvana : des bonbons vendus à l'école, un premier business de caramels, une boutique de dropshipping sans commande, l'échec et la dépression, et pourquoi elle a créé Harmony Verify."
+      },
+      "lead": {
+        "en": "My real story, from candy at school to building a company. Each lesson takes one moment of my journey, explains what it taught me with simple examples, and ends with an exercise for your own project.",
+        "fr": "Mon histoire vraie, des bonbons à l'école à la création d'une entreprise. Chaque leçon reprend un moment de mon parcours, explique ce qu'il m'a appris avec des exemples simples, et se termine par un exercice pour ton propre projet."
+      }
     }
   ]
 }
